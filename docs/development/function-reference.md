@@ -4,7 +4,7 @@
 
 ## 공통 문서와 PDF 출력
 
-[index.html](../../portfolio/index.html)의 본문과 [latest.css](../../portfolio/latest.css), [latest.js](../../portfolio/latest.js)가 웹 열람과 PDF 출력의 공통 원본입니다. 경험기술서 `#experience-record`와 27개 경험 목록 `#experience-catalog`도 HTML 본문에 포함합니다. 별도의 PDF 본문 데이터나 생성 함수는 두지 않습니다.
+[index.html](../../portfolio/index.html)의 본문과 [latest.css](../../portfolio/latest.css), [latest.js](../../portfolio/latest.js)가 웹 열람과 PDF 출력의 공통 원본입니다. 경험기술서 `#experience-record`는 3개 `.summary-sheet`로 구성해 인쇄 시 3쪽으로 출력합니다. 각 프로젝트 제목은 앞부분의 실제 화면으로 연결합니다. 27개 경험 목록 `#experience-catalog`도 HTML 본문에 포함합니다. 별도의 PDF 본문 데이터나 생성 함수는 두지 않습니다.
 
 `Chrome 인쇄 → beforeprint → preparePrint → 인쇄 CSS로 본문·모든 갤러리 출력 → PDF 저장 또는 취소 → afterprint → restoreAfterPrint`
 
