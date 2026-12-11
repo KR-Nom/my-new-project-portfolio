@@ -66,7 +66,7 @@ function updateActiveNavigation(links, sections) {
   let activeId = "";
   for (const section of sections) {
     if (section.getBoundingClientRect().top <= activationLine) {
-      activeId = section.id === "selected" ? "projects" : section.id;
+      activeId = section.id === "selected" ? "projects" : section.id === "experience-catalog" ? "experience-record" : section.id;
     }
   }
   // 마지막 구간이 짧아 활성 기준선에 닿지 못해도 문서 끝에서는 자료 메뉴를 표시합니다.
@@ -91,7 +91,7 @@ function initializePortfolio() {
   const projects = Array.from(document.querySelectorAll(".project[data-category]"));
   const buttons = Array.from(document.querySelectorAll("[data-filter]"));
   const links = Array.from(document.querySelectorAll('.main-nav a[href^="#"]'));
-  const sections = Array.from(document.querySelectorAll("#selected, #projects, #experience, #documents"));
+  const sections = Array.from(document.querySelectorAll("#selected, #projects, #experience, #experience-record, #experience-catalog, #documents"));
   if (!toolbar || !status || projects.length === 0 || buttons.length === 0) return;
   let navigationFrame = 0;
   let printState = null;

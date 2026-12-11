@@ -473,75 +473,153 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .hero::before { display: none; }
   .button, .case-toggle, .preview-card { border: 1px solid ButtonText; }
 }
+.closing-principles { grid-column: 1 / -1; }
+.record-section { padding-block: 80px; border-top: 1px solid var(--ink); }
+.record-header { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: end; margin-bottom: 38px; }
+.record-header h2 { margin-top: 12px; font-size: clamp(32px, 4vw, 52px); line-height: 1.2; letter-spacing: -.055em; }
+.record-header p { color: var(--muted); line-height: 1.85; }
+.record-toc { margin-bottom: 46px; padding: 26px 30px; border: 1px solid var(--line); background: var(--white); }
+.record-toc ol, .record-toc ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px 24px; list-style: none; }
+.record-toc a { color: var(--blue); font-size: 13px; }
+.record-group-header { margin: 48px 0 24px; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
+.record-group-header h3 { font-size: 28px; line-height: 1.4; letter-spacing: -.04em; }
+.record-chapter { padding: 30px 34px; margin-bottom: 22px; border: 1px solid var(--line); background: var(--white); scroll-margin-top: 120px; }
+.record-chapter > h3, .record-chapter > h4 { margin-bottom: 18px; color: var(--ink); font-size: 23px; font-weight: 800; line-height: 1.5; letter-spacing: -.035em; }
+.record-body { color: var(--muted); font-size: 15px; line-height: 1.95; }
+.record-body p + p, .record-body ul + p, .record-body p + ul { margin-top: 14px; }
+.record-body strong { color: var(--ink); font-weight: 700; }
+.record-body a { color: var(--blue); text-decoration: underline; text-decoration-thickness: 1px; }
+.record-body ul, .record-body ol { padding-left: 20px; }
+.record-body li + li { margin-top: 10px; }
+.record-body blockquote { margin: 0; padding: 8px 0 8px 22px; border-left: 3px solid var(--blue); }
+.record-body table { width: 100%; margin-block: 18px; border-collapse: collapse; font-size: 13px; }
+.record-body th, .record-body td { padding: 12px 14px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.record-body th { color: var(--ink); background: var(--paper-deep); }
+.record-body code { font-size: .92em; overflow-wrap: anywhere; }
+.record-body h3, .record-body h4 { margin: 24px 0 12px; color: var(--ink); }
+@media (max-width: 640px) {
+  .record-section { padding-block: 48px; }
+  .record-header { grid-template-columns: 1fr; gap: 18px; margin-bottom: 26px; }
+  .record-toc { padding: 20px; }
+  .record-toc ol, .record-toc ul { grid-template-columns: 1fr; gap: 10px; }
+  .record-chapter { padding: 22px 18px; scroll-margin-top: 145px; }
+  .record-chapter > h3, .record-chapter > h4 { font-size: 21px; }
+  .record-body { font-size: 14px; }
+  .record-body table { font-size: 11px; }
+  .record-body th, .record-body td { padding: 8px 6px; overflow-wrap: anywhere; }
+}
 @media print {
-  @page { size: A4 portrait; margin: 12mm; }
-  html { scroll-behavior: auto; }
-  body { background: white; font-size: 9pt; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  @page {
+    size: A4 portrait;
+    margin: 12mm 12mm 16mm;
+    @bottom-left { content: "JANG HYEONJIN · PORTFOLIO"; font-family: sans-serif; font-size: 6pt; color: #53615e; }
+    @bottom-right { content: counter(page); font-family: sans-serif; font-size: 7pt; color: #2449d8; }
+  }
+  html { scroll-behavior: auto; scroll-padding: 0; }
+  body { padding-inline: 2mm; background: var(--paper); font-size: 9pt; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   a { text-decoration: none !important; }
+  p, li { orphans: 3; widows: 3; }
+  h2, h3, h4, dt { break-after: avoid; }
   .section-shell { width: 100%; }
-  .site-header, .skip-link, .project-toolbar, .hero-actions, .hero-index, .main-nav, .back-top, .approach, .mobile-detail, .catalog-callout, .download-section, .site-footer, .work-preview, .section-route, .case-toggle { display: none !important; }
-  .hero::before { display: none; }
-  .hero { grid-template-columns: minmax(0,1.3fr) minmax(0,.8fr); gap: 12mm; min-height: 235mm; padding-block: 20mm; break-after: page; }
+  .site-header, .skip-link, .project-toolbar, .hero-actions, .main-nav, .back-top, .case-toggle, .preview-arrow { display: none !important; }
+  .hero { grid-template-columns: minmax(0,1.3fr) minmax(0,.8fr); gap: 12mm; min-height: 250mm; padding-block: 25mm; break-after: page; }
+  .hero::before { opacity: .55; }
   .hero h1 { font-size: 38pt; }
   .type-outline { color: var(--blue); -webkit-text-stroke: 0; }
   .hero-copy .eyebrow { font-size: 7pt; margin-bottom: 8mm; }
   .hero-lead { margin-top: 8mm; font-size: 17pt; }
-  .hero-description { font-size: 9pt; }
-  .hero-portrait { max-width: 65mm; padding: 3mm 3mm 0; box-shadow: 2mm 2mm 0 var(--ink); }
-  .portrait-mark { width: 16mm; height: 16mm; right: -3mm; top: -3mm; font-size: 12pt; }
+  .hero-description { font-size: 10pt; }
+  .hero-portrait { max-width: 65mm; margin-right: 3mm; padding: 3mm 3mm 0; box-shadow: 2mm 2mm 0 var(--ink); }
+  .portrait-mark { width: 16mm; height: 16mm; right: -3mm; top: -3mm; font-size: 11pt; }
   .portrait-label { font-size: 5pt; margin-bottom: 3mm; }
   .portrait-caption { padding-block: 3mm; }
   .portrait-caption strong { font-size: 11pt; }
   .portrait-caption div > span, .portrait-caption a { font-size: 6pt; }
-  .hero-meta { font-size: 7pt; }
   .hero-note { margin-top: 9mm; padding-top: 4mm; }
-  .hero-note > span { display: block; font-size: 5pt; }
-  .hero-note p { font-size: 7pt; }
-  .projects { padding-top: 0; }
-  .projects > .section-heading { display: block; margin-bottom: 8mm; }
+  .hero-note > span { font-size: 6pt; }
+  .hero-note p { font-size: 8pt; }
+  .work-preview { padding-block: 10mm; }
+  .preview-header { margin-bottom: 7mm; }
+  .preview-header h2 { font-size: 24pt; }
+  .preview-header > a { display: none; }
+  .preview-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4mm; }
+  .preview-card { break-inside: avoid; box-shadow: 1mm 1mm 0 var(--ink); }
+  .preview-top { padding: 3mm; }
+  .preview-number { font-size: 17pt; }
+  .preview-tag { font-size: 6pt; }
+  .preview-copy { padding: 4mm; }
+  .preview-copy h3 { font-size: 15pt; }
+  .preview-copy p { font-size: 8pt; }
+  .approach { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5mm; padding-block: 8mm; }
+  .approach-intro { grid-column: 1 / -1; }
+  .approach-intro h2 { font-size: 20pt; }
+  .approach-intro h2 br { display: none; }
+  .approach article { padding: 0; border: 0; }
+  .approach .small-index { font-size: 6pt; }
+  .approach h3 { margin-top: 3mm; font-size: 11pt; }
+  .approach article p { font-size: 9pt; margin-top: 3mm; }
+  .projects { break-before: page; padding-block: 0; }
+  .projects > .section-heading { display: block; margin-bottom: 6mm; }
   .section-heading .eyebrow { font-size: 6pt; }
   .section-heading h2 { margin-top: 3mm; font-size: 21pt; }
   .projects > .section-heading h2 br { display: none; }
   .projects > .section-heading > p { display: none; }
-  .project, .project[hidden] { display: block !important; break-before: page; padding-top: 9mm; border-top: 1px solid #aeb7b1; }
-  .project-featured { break-before: auto; padding-top: 5mm; }
-  .project-heading { gap: 5mm; margin-bottom: 6mm; }
+  .project, .project[hidden] { display: block !important; break-before: page; margin: 0; padding: 7mm 0 0; border-top: 1px solid var(--line); }
+  .project-featured { break-before: auto; padding-top: 4mm; }
+  .project-heading { gap: 5mm; margin-bottom: 5mm; }
   .project-number { font-size: 20pt; }
-  .project-type { font-size: 5.5pt; margin-bottom: 2mm; }
+  .project-type { font-size: 6pt; margin-bottom: 2mm; }
   .project-heading h3 { display: block; font-size: 20pt; }
-  .project-heading h3 span { margin-top: 2mm; font-size: 9pt; }
+  .project-heading h3 span { display: block; margin-top: 2mm; font-size: 9pt; }
   .project-link { min-height: auto; font-size: 6pt; padding-left: 3mm; }
   .case-details > .project-layout, .project-layout { display: block; padding: 0; }
   .case-details::details-content { display: block; content-visibility: visible; }
-  .screen-gallery, .screen-source { display: none; }
-  .project-visual { margin-bottom: 6mm; }
-  .screen-frame { max-height: 118mm; box-shadow: none; }
+  .project-visual { margin-bottom: 5mm; }
+  .screen-frame { max-height: none; box-shadow: none; break-inside: avoid; }
   .screen-bar { height: 5mm; font-size: 4pt; }
-  .screen-frame > img, .screen-frame > a > img { width: 100%; max-height: 105mm; object-fit: contain; }
+  .screen-frame > img, .screen-frame > a > img { width: 100%; height: 91mm; max-height: none; object-fit: contain; }
   .screen-frame figcaption { padding: 2mm 3mm; font-size: 6pt; }
   .flow { display: flex; gap: 4mm; margin-top: 3mm; }
   .flow-label { font-size: 5pt; }
   .flow li { font-size: 6pt; }
   .flow li + li::before { margin-inline: 2mm; }
   .project-story { display: block; }
-  .project-summary { margin-bottom: 4mm; font-size: 14pt; }
+  .project-summary { margin-bottom: 4mm; font-size: 13pt; }
   .project-summary br { display: none; }
-  .project-story dl { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5mm; }
-  .project-story dt { font-size: 6pt; margin-bottom: 1.5mm; }
-  .project-story dd { font-size: 7pt; line-height: 1.75; }
-  .project-result { margin-top: 4mm; padding-top: 3mm; }
-  .project-result > span { font-size: 5.5pt; }
-  .project-result strong { display: inline; margin-left: 3mm; font-size: 8pt; }
-  .project-result p { margin-top: 1mm; font-size: 6.5pt; }
+  .project-story dl { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5mm; }
+  .project-story dt { font-size: 7pt; margin-bottom: 1.5mm; }
+  .project-story dd { font-size: 8pt; line-height: 1.7; }
+  .project-result { margin-top: 4mm; padding-top: 3mm; break-inside: avoid; }
+  .project-result > span { font-size: 6pt; }
+  .project-result strong { display: inline; margin-left: 3mm; font-size: 9pt; }
+  .project-result p { margin-top: 1mm; font-size: 7pt; }
   .tech-list { margin-top: 3mm; }
-  .tech-list li { padding: 1mm 2mm; font-size: 5pt; }
-  .project-footnote { margin-top: 2mm; font-size: 5.5pt; }
+  .tech-list li { padding: 1mm 2mm; font-size: 6pt; }
+  .project-footnote { margin-top: 2mm; font-size: 6.5pt; }
+  .screen-howtodo > img { height: 70mm; }
+  .mobile-detail { display: flex; gap: 5mm; margin-top: 3mm; padding: 3mm; break-inside: avoid; }
+  .mobile-detail img { width: 12mm; height: 26mm; }
+  .mobile-detail strong { margin-top: 1mm; font-size: 10pt; }
+  .mobile-detail p { margin-top: 1mm; font-size: 7pt; }
+  .mobile-detail .small-index { font-size: 5pt; }
+  .screen-gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5mm; margin: 0; padding-top: 7mm; break-before: page; }
+  .screen-gallery::before { content: attr(aria-label); grid-column: 1 / -1; padding-bottom: 4mm; border-bottom: 2px solid var(--blue); color: var(--ink); font-size: 19pt; font-weight: 800; }
+  .screen-gallery > a { display: block; break-inside: avoid; }
+  .screen-gallery img { height: 54mm; aspect-ratio: auto; object-fit: contain; background: white; }
+  .screen-gallery > a > span { padding: 2.5mm; font-size: 7pt; }
+  .screen-gallery-pair { grid-template-columns: 1fr; }
+  .screen-gallery-pair img { height: 91mm; }
+  .screen-source { display: block; margin-top: 5mm; font-size: 7pt; line-height: 1.7; break-inside: avoid; }
+  .catalog-callout { display: flex; padding: 7mm; margin: 8mm 0; break-inside: avoid; }
+  .catalog-callout h3 { font-size: 14pt; }
+  .catalog-callout p { font-size: 8pt; }
+  .catalog-callout .button { font-size: 7pt; padding: 3mm; }
   .experience-section { break-before: page; padding: 9mm 7mm; background: var(--ink); }
   .experience-section .section-heading { display: block; margin-bottom: 7mm; }
-  .experience-section .section-heading > p { display: none; }
+  .experience-section .section-heading > p { font-size: 8pt; }
   .experience-grid { grid-template-columns: minmax(0,1.55fr) minmax(0,1fr); gap: 8mm; }
   .career-item { break-inside: avoid; padding-block: 4mm; }
-  .career-meta { font-size: 4.5pt; }
+  .career-meta { font-size: 5pt; }
   .career-item h3 { font-size: 13pt; margin-top: 3mm; gap: 2mm; }
   .career-item h3 span { font-size: 7pt; }
   .career-item p { font-size: 7pt; margin-top: 2mm; line-height: 1.75; }
@@ -559,7 +637,7 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .skills-section h3 { font-size: 11pt; }
   .skills-grid { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 4mm; margin-top: 4mm; }
   .skills-grid h4 { font-size: 6pt; }
-  .skills-grid p { font-size: 5.5pt; margin-top: 2mm; }
+  .skills-grid p { font-size: 6pt; margin-top: 2mm; }
   .awards-section { break-before: page; padding-block: 10mm; }
   .awards-section .section-heading { display: block; margin-bottom: 9mm; }
   .awards-section .section-heading > p { font-size: 8pt; margin-top: 4mm; }
@@ -571,4 +649,34 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .award-card > p:not(.award-rank) { font-size: 8pt; margin-top: 4mm; }
   .award-organizer { font-size: 6pt; }
   .award-tag { font-size: 5pt; padding-top: 5mm; }
+  .record-section { break-before: page; padding-block: 8mm 0; border: 0; }
+  .record-header { display: block; margin-bottom: 8mm; break-after: avoid; }
+  .record-header h2 { font-size: 29pt; margin-top: 3mm; }
+  .record-header p { margin-top: 3mm; font-size: 9pt; }
+  .record-toc { padding: 5mm; margin-bottom: 8mm; break-inside: avoid; }
+  .record-toc ol, .record-toc ul { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2mm 5mm; }
+  .record-toc a { font-size: 7.5pt; }
+  .record-group-header { margin: 8mm 0 5mm; padding-bottom: 3mm; break-after: avoid; }
+  .record-group-header h3 { font-size: 17pt; }
+  .record-chapter { break-inside: avoid; padding: 6mm; margin: 0 0 6mm; border-left: 1mm solid var(--blue); }
+  .record-chapter[data-record-kind="project"] { padding: 5mm; margin-bottom: 5mm; }
+  .record-chapter > h3, .record-chapter > h4 { margin-bottom: 3mm; font-size: 13pt; }
+  .record-body { font-size: 9pt; line-height: 1.8; }
+  .record-body p + p, .record-body ul + p, .record-body p + ul { margin-top: 3mm; }
+  .record-body li + li { margin-top: 2mm; }
+  .record-body blockquote { padding-left: 4mm; }
+  .record-body table { font-size: 8pt; margin-block: 3mm; }
+  .record-body th, .record-body td { padding: 2.5mm; }
+  .record-body tr { break-inside: avoid; }
+  .record-body h3, .record-body h4 { font-size: 12pt; margin: 4mm 0 2mm; }
+  .download-section { display: block; break-before: page; padding-block: 15mm 16mm; }
+  .closing-principles { margin-bottom: 18mm; }
+  .download-copy h2 { font-size: 30pt; }
+  .download-copy p { font-size: 11pt; }
+  .contact-actions { margin-top: 10mm; }
+  .contact-actions .button, .contact-actions .text-link { font-size: 10pt; }
+  .document-list { margin-top: 10mm; }
+  .document-list a[download] { display: none; }
+  .site-footer { display: flex; padding-block: 10mm; margin-top: 10mm; }
+  .site-footer p { font-size: 8pt; }
 }

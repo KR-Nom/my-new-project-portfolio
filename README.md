@@ -7,13 +7,13 @@
 
 사용자가 다음 행동을 알 수 있는 화면을 만들고,<br>그 뒤의 API, 데이터, 검증 기준까지 연결합니다.
 
-[PDF 포트폴리오](./portfolio/hyeonjin-portfolio.pdf) · [경험기술서](./portfolio/experience.md) · [전체 경험](./portfolio/experience-catalog.md)
+[통합 포트폴리오 PDF](./portfolio/hyeonjin-portfolio.pdf) · [같은 내용의 HTML](./portfolio/index.html)
 
 [GitHub](https://github.com/KR-Nom) · [Email](mailto:jhn17577@gmail.com)
 
 </td><td width="30%" align="center"><img src="./portfolio/assets/latest/portrait.jpg" width="210" alt="장현진 프로필 사진"></td></tr></table>
 
-**12개 대표 사례**에 사용자 흐름과 구현 판단을, **27개 경험 묶음**에 제품·PoC·교육 실습의 넓이를 담았습니다. 원래 프로젝트와 이후 AI 코딩 도구를 활용한 확장은 구분해 기록했습니다.
+**12개 대표 사례**와 실제 화면, 경력·수상, 상세 경험기술서, **27개 경험 묶음**을 하나의 포트폴리오로 담았습니다. HTML 전체를 그대로 인쇄한 PDF 한 파일로 제출할 수 있습니다. 원래 프로젝트와 이후 AI 코딩 도구를 활용한 확장은 구분해 기록했습니다.
 
 ## 가장 최근에 연결한 업무
 
@@ -134,9 +134,9 @@
 
 ## 자료 안내
 
-- [PDF](./portfolio/hyeonjin-portfolio.pdf): 사진·프로젝트 화면·경력·수상·대표 사례를 담은 제출용 문서
-- [경험기술서](./portfolio/experience.md): 문제, 역할, 선택, 구현과 확인 범위를 담은 상세 서술
-- [HTML](./portfolio/index.html): 반응형 화면 중심 소개. 저장소를 내려받아 열면 이미지도 함께 표시됩니다.
+- [통합 PDF](./portfolio/hyeonjin-portfolio.pdf): 사진·대표 사례·모든 화면 갤러리·경력·수상·경험기술서·27개 경험을 이어 담은 제출용 문서
+- [HTML 원본](./portfolio/index.html): PDF와 같은 본문의 반응형 포트폴리오. 저장소를 내려받아 열면 이미지도 함께 표시됩니다.
+- [경험기술서 참고 기록](./portfolio/experience.md) · [전체 경험 참고 기록](./portfolio/experience-catalog.md): HTML 본문에 포함한 상세 서술의 편집 근거
 - [이전 실행 검증 기록](./portfolio/VERIFICATION-13.md): 기존 9개 서비스의 실행 근거. 이번 문서 갱신에서 프로젝트 테스트를 재실행한 것은 아닙니다.
 
 스크린샷은 기존 실행 기록의 화면이며 데모·합성 자료를 포함합니다. 이후 AI 도구 보조 확장을 과거 팀 프로젝트 성과로 소급하지 않습니다. 코드·데이터 출처와 현재 제한은 각 프로젝트 README에 남겼습니다.

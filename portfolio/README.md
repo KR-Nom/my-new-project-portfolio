@@ -1,30 +1,34 @@
 # 포트폴리오 사용 안내
 
-2026.12 최신 포트폴리오는 화면 중심 소개와 경험기술서를 함께 제공합니다.
+포트폴리오의 제출 원본은 [index.html](./index.html) 한 문서입니다. 대표 프로젝트와 실제 화면, 경력·수상, 경험기술서, 27개 경험 목록을 본문에 함께 담습니다. PDF도 이 문서를 Chrome에서 인쇄해 만듭니다. 현재 제출본은 A4 37쪽이며 12개 대표 사례·모든 화면 갤러리·경력·수상·상세 경험·27개 경험 목록을 포함합니다.
 
 | 파일 | 용도 |
 |---|---|
-| [hyeonjin-portfolio.pdf](./hyeonjin-portfolio.pdf) | 사진·프로젝트 화면·경력·수상을 담은 제출용 PDF |
-| [index.html](./index.html) | 반응형 소개. 같은 폴더의 CSS·JS·assets와 함께 사용 |
-| [experience.md](./experience.md) | 12개 대표 사례의 문제·개인 역할·구현·확인 범위 |
-| [experience-catalog.md](./experience-catalog.md) | 제품·PoC·학습을 구분한 27개 경험 묶음 |
+| [index.html](./index.html) | 웹 열람과 PDF 인쇄의 공통 본문. 같은 폴더의 CSS·JS·assets와 함께 사용 |
+| [latest.css](./latest.css) | 반응형 화면과 A4 인쇄 배치 |
+| [latest.js](./latest.js) | 분야 필터·바로가기·현재 메뉴·인쇄 전후 상태 처리 |
+| [hyeonjin-portfolio.pdf](./hyeonjin-portfolio.pdf) | 같은 HTML 본문과 이미지 갤러리를 인쇄한 제출용 PDF |
+| [experience.md](./experience.md) | 경험기술서의 편집 근거·참고 기록 |
+| [experience-catalog.md](./experience-catalog.md) | 27개 경험 목록의 편집 근거·참고 기록 |
 | [profile-evidence.md](./profile-evidence.md) | 사용자 확인 이력과 수상명 |
 | [screen-sources.md](./screen-sources.md) | 팀 프로젝트 화면별 출처·소스 기준·표시 범위 |
-| [build_latest.py](./build_latest.py) | 최신 PDF 생성 스크립트 |
 
 ## 열기와 편집
 
 저장소를 내려받은 뒤 `portfolio/index.html`을 브라우저에서 엽니다. GitHub 파일 보기에서는 HTML 코드가 표시되므로 바로 읽을 문서는 PDF와 README를 이용하세요.
 
-HTML은 `index.html`, `latest.css`, `latest.js`에서 편집합니다. PDF는 `experience.md`를 근거로 정리한 `build_latest.py`의 사례 데이터·레이아웃을 사용합니다. Markdown 수정이 자동 반영되지는 않으므로 두 파일을 함께 갱신합니다. 재생성에는 Python ReportLab·Pillow와 한글 TrueType 글꼴이 필요합니다.
+본문은 `index.html`에서, 배치와 동작은 `latest.css`, `latest.js`에서 편집합니다. 문서 마지막의 `#experience-record`에 경험기술서, `#experience-catalog`에 27개 경험 목록을 포함합니다. 열람자가 외부 Markdown을 내려받지 않아도 본문 안에서 이어서 읽을 수 있습니다.
 
-HTML·저장소 README는 대표 화면과 보조 갤러리를 제공하고, PDF는 사례별 대표 화면과 설명을 17쪽 구성에 담습니다. HTML의 보조 갤러리 이미지를 누르면 원본 PNG가 새 탭에서 열립니다. 화면 출처나 역할이 바뀌면 [화면 자료 출처](./screen-sources.md)와 해당 사례 설명도 함께 갱신합니다.
+참고 Markdown은 HTML에 자동 동기화되지 않습니다. 사실이나 개인 역할을 수정할 때 제출 원본의 해당 본문과 참고 기록을 함께 맞추고 PDF를 다시 인쇄합니다. 화면 출처나 역할이 바뀌면 [화면 자료 출처](./screen-sources.md)도 갱신합니다.
 
-```sh
-python3 -B portfolio/build_latest.py --font-regular /path/to/NanumGothic-Regular.ttf --font-bold /path/to/NanumGothic-Bold.ttf
-```
+## PDF 저장
 
-스크립트는 `portfolio/hyeonjin-portfolio.pdf`만 생성·덮어씁니다. 원본 자료와 실행 프로젝트는 변경하지 않습니다.
+1. Chrome에서 `portfolio/index.html`을 열고 이미지가 표시되는지 확인합니다.
+2. 인쇄에서 대상을 **PDF로 저장**, 용지를 **A4**, 배율을 **100%**로 설정합니다.
+3. **배경 그래픽을 켜고 머리글·바닥글을 끕니다.** 여백은 `latest.css`의 `@page` 설정을 따르도록 사용자 지정 여백으로 덮어쓰지 않습니다.
+4. 미리보기에서 대표 사례 12개, 모든 이미지 갤러리, 경험기술서와 27개 경험 목록을 확인한 뒤 `portfolio/hyeonjin-portfolio.pdf`로 저장합니다.
+
+인쇄 전에는 필터와 관계없이 사례 12개를 모두 펼치고, 인쇄 완료나 취소 후에는 기존 필터·접힘 상태로 돌아갑니다. 이미지 갤러리도 PDF에 포함됩니다. 내용은 같고 화면 크기와 종이에 맞춰 배치만 달라집니다.
 
 ## 자료 기준
 
@@ -44,6 +48,6 @@ python3 -B portfolio/build_latest.py --font-regular /path/to/NanumGothic-Regular
 
 ## 화면의 읽기 순서
 
-소개 → 대표 작업 3개 미리보기 → 관심 분야별 상세 → 경력·수상 → 자료 다운로드·연락 순서입니다. 셀장고·HowToDo·DocLens는 처음부터 펼쳐 보여 주고 다른 사례는 제목 아래에서 열 수 있습니다. 대표 카드로 이동하면 필터와 접힘 상태도 함께 해제합니다.
+소개 → 대표 작업 3개 미리보기 → 관심 분야별 상세 → 경력·수상 → 경험기술서 → 27개 경험 목록 → PDF·연락 순서입니다. 셀장고·HowToDo·DocLens는 처음부터 펼쳐 보여 주고 다른 사례는 제목 아래에서 열 수 있습니다. 대표 카드로 이동하면 필터와 접힘 상태도 함께 해제합니다.
 
-단순한 정보 배치를 바탕으로 큰 타이포, 선명한 윤곽선, 반투명 헤더, 표지의 은은한 오로라 색을 사용합니다. 동작 줄이기 설정을 따릅니다. 브라우저 인쇄 시 전체 사례를 펼치되 보조 갤러리는 숨겨 대표 화면과 본문을 중심으로 출력하며, 인쇄 후 사용자가 보던 필터·접힘 상태를 복원합니다.
+단순한 정보 배치를 바탕으로 큰 타이포, 선명한 윤곽선, 반투명 헤더, 표지의 은은한 오로라 색을 사용합니다. 동작 줄이기 설정을 따르며, HTML의 갤러리 이미지를 누르면 원본 PNG가 새 탭에서 열립니다.
