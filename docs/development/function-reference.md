@@ -14,7 +14,7 @@
 | `build_pdf` | regular·bold TrueType 경로 → PDF 경로 | 폰트·이미지 존재 확인, 등록, 17쪽 생성. 같은 폴더 PDF 한 파일만 생성·덮어쓰기 |
 | `cover_page` | Canvas → 없음 | 사진·소개·대표 화면 표지. `page_base`, `paragraph`, `draw_image`, `linked_text`, `box` 이용 |
 | `career_page` | Canvas → 없음 | 경력·학력·교육 소개. 공통 배경과 문단·도형 이용 |
-| `project_page` | Canvas·사례 dict·번호 → 없음 | 화면 또는 다이어그램, 사용자 흐름, 역할·판단·결과·근거 링크. `draw_image` 또는 `draw_diagram`, `draw_flow` 호출 |
+| `project_page` | Canvas·사례 dict·번호 → 없음 | 사례의 대표 `image`와 선택 `caption`, 사용자 흐름, 역할·판단·결과·근거 링크. `draw_image`, `draw_flow` 호출 |
 | `awards_page` | Canvas → 없음 | 프로젝트와 연결된 수상 4건 표시 |
 | `catalog_page` | Canvas → 없음 | 분야별 경험 27개 목록과 상세 자료 링크 |
 | `closing_page` | Canvas → 없음 | 개발 기준·연락처·공개 자료 링크 |
@@ -24,9 +24,10 @@
 | `page_base` | Canvas·쪽 번호·구분·테마 → 없음 | 배경·머리말·꼬리말 공통 표시 |
 | `draw_image` | Canvas·파일명·배치 → 없음 | `assets/latest` 이미지를 비율 유지해 포함. 원본 변경 없음 |
 | `draw_flow` | Canvas·단계 목록·위치 → 없음 | 동일 너비 단계 카드·연결 표시. 텍스트 높이 검사 |
-| `draw_diagram` | Canvas·프로젝트 구분·영역 → 없음 | Re:Work·Rootkit의 설명용 흐름도. 실제 화면과 구분 |
 
 이미지·폰트 누락은 파일 관련 예외, 문단 범위 초과는 `ValueError`로 중단됩니다. `main`의 인자 오류는 `SystemExit`입니다. 파일 생성은 `build_pdf`에서 명시적으로 실행하며 원본 자료·환경·캐시는 작성하지 않습니다.
+
+모든 사례의 대표 화면은 이미지 경로로 지정합니다. 팀 화면의 출처와 소스 기준은 [화면 자료 출처](../../portfolio/screen-sources.md)를 따르며, `draw_diagram`을 통한 프로젝트별 그림 생성은 사용하지 않습니다. 보조 갤러리 전체를 PDF에 반복 삽입하지 않아 17쪽 구성을 유지합니다.
 
 ## 정적 화면 탐색
 
@@ -54,3 +55,5 @@
 | `restoreAfterPrint` | 없음 → 없음 | 인쇄 완료·취소 후 이전 표시·접힘 상태 복원, 임시 상태 해제 |
 
 이 함수들은 파일·네트워크·저장소를 변경하지 않습니다. 필터 입력은 페이지에 정의한 버튼 값을 사용합니다. 상세 펼침은 네이티브 `details/summary`여서 JavaScript 없이도 키보드로 사용할 수 있습니다. JavaScript가 없으면 분야 도구 모음은 숨겨지고 사례 12개를 모두 탐색할 수 있습니다.
+
+보조 화면 갤러리는 원본 PNG에 연결된 HTML 링크이며, 클릭 시 새 탭으로 열립니다. 별도 갤러리 함수나 상태는 없습니다. 인쇄할 때 보조 갤러리를 숨기는 처리는 CSS가 맡고, `preparePrint`·`restoreAfterPrint`는 기존처럼 사례의 표시·접힘 상태만 보관하고 복원합니다.

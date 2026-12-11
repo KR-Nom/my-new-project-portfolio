@@ -55,24 +55,24 @@ PROJECTS: list[dict[str, Any]] = [
     {
         "title": "Re:Work", "subtitle": "결과물에 남지 않은 업무 규칙과 판단 근거를 복원",
         "type": "업무 역설계 Agent · 2026.10 개발 기록", "stack": "FastAPI · LangGraph · MCP · PostgreSQL · RabbitMQ",
-        "diagram": "rework", "flow": ["CSV·PDF 등록", "규칙·근거 분석", "담당자 확인", "매뉴얼·초안"],
+        "image": "rework-dashboard.png", "caption": "팀 저장소의 실제 대시보드 · 자료 등록과 업무 지식 · 추가 화면은 팀 저장소에서 확인", "flow": ["CSV·PDF 등록", "규칙·근거 분석", "담당자 확인", "매뉴얼·초안"],
         "problem": "완성 보고서와 원천 자료만으로는 다음 담당자가 계산 과정과 예외 판단을 다시 조사해야 합니다.",
         "role": "기획 및 MCP 설계를 담당했습니다. 업무 목표와 도구의 책임 경계를 연결했습니다.",
         "decision": "프로젝트는 API·큐·Worker·업무/검색 MCP를 분리합니다. outbox·실행 임대·중복 방지·체크포인트를 연결합니다.",
         "result": "기존 사례: 계산 슬롯 16/16 재현, 확인 질문 18개에서 6-9개로 정리, 장애 주입 후 재시도·재개 기록.",
         "scope": "프로젝트의 로컬 개발 사례입니다. 전체 구현을 개인 단독 성과로 환산하거나 일반 성능으로 확대하지 않습니다.",
-        "path": "portfolio/experience.md",
+        "url": "https://github.com/skala-5-final/rework",
     },
     {
         "title": "Rootkit", "subtitle": "업무·이메일 온보딩 속 한국어 연습 기능의 RAG 연동",
         "type": "온보딩·학습 서비스 · 담당: 한국어 연습 기능 RAG 연동", "stack": "Next.js · TypeScript · FastAPI · PostgreSQL · RAG",
-        "diagram": "rootkit", "flow": ["연습 맥락", "자료 검색", "근거 연결", "학습·피드백"],
+        "image": "rootkit-kits.png", "caption": "팀 최신 소스의 실제 학습 키트 · 한국어·영어 선택 · 개인 담당: 한국어 연습 RAG 연동", "flow": ["연습 맥락", "자료 검색", "근거 연결", "학습·피드백"],
         "problem": "학습자는 글쓰기 피드백과 참고 자료의 근거가 연결돼야 어떤 표현을 왜 고칠지 이해할 수 있습니다.",
         "role": "전체 서비스는 업무·이메일 온보딩입니다. 그 안에서 맡은 부분은 한국어 연습 기능의 RAG 연동입니다.",
         "decision": "이전 구현은 문제 기준 스냅샷·요청 재사용·평가 검토를 분리했습니다. 개인 담당 기능과 서비스 전체를 구분합니다.",
         "result": "이전 구현 기록: Python 76개·웹 회귀 24개·HTTP 경계 12개 검사, 실제 모델 답안 7개 사례 등.",
-        "scope": "위 수치는 2026.10의 이전 구현 기록입니다. 개인 담당 한국어 연습 기능의 최신 검증 완료를 뜻하지 않습니다.",
-        "url": "https://github.com/KR-Nom/rootkit",
+        "scope": "수치는 2026.10 기록입니다. 이번 확인은 로그인·키트·기본 연습이며 RAG 심화 연습은 승인 문제집이 없어 미실행입니다.",
+        "url": "https://github.com/skala-5-final/rootkit",
     },
     {
         "title": "HowToDo", "subtitle": "팀마다 다른 나의 역할을 보여 주는 협업 프로필",
@@ -130,15 +130,16 @@ PROJECTS: list[dict[str, Any]] = [
         "path": "Spring/Online-shoppingmall/README.md",
     },
     {
-        "title": "GOLABA", "subtitle": "신청자의 접수와 담당자의 검토를 분리한 흐름",
-        "type": "기존 MSA 경험 + 후속 실행 데모", "stack": "웹 UI · FastAPI · SQLite 작업 큐",
-        "image": "golaba.png", "flow": ["공고·신청", "사전 점검", "보완 제출", "담당자 승인"],
-        "problem": "접수 완료와 승인 완료는 다른 상태입니다. 재제출과 재시작 이후에도 진행 상태가 이어져야 합니다.",
-        "role": "기존 백엔드 경계·이벤트·데이터 계약 검토 경험을 바탕으로 별도 로컬 실행본을 구성했습니다.",
-        "decision": "신청자·담당자 역할과 제출 차수를 나누고 작업 임대·중복 방지·권한·처리 상태 저장을 연결했습니다.",
-        "result": "기존 API·DB 통합 검사 8개와 접수→보완→승인, 큐 복구·권한·모바일 배치 기록.",
-        "scope": "합성 자료·규칙 점검·SQLite 큐를 사용합니다. 원래 MSA의 Kafka·서비스별 DB 설계와 별개입니다.",
-        "path": "projects/golaba/README.md",
+        "title": "GOLABA", "subtitle": "지원사업 탐색·신청·심사를 연결하는 팀 MSA 프로젝트",
+        "type": "원본 팀 서비스 + 후속 로컬 구현", "stack": "Vue · MSA 설계 · REST/Kafka 계약 · FastAPI 후속 구현",
+        "image": "golaba-main.png", "caption": "원본 Vue 랜딩 화면 · 팀 저장소 소스와 대조 · 원본 심사 UI는 API 연동 준비 상태",
+        "flow": ["지원사업 탐색", "신청·접수", "서류 확인", "심사 상태"],
+        "problem": "지원사업 정보와 신청 절차가 흩어져 있으면 신청자와 담당자가 처리 상태를 함께 확인하기 어렵습니다.",
+        "role": "백엔드 영역에서 서비스 경계·REST/Kafka 이벤트·데이터 계약을 검토하고 서비스별 DB 분리를 제안했습니다.",
+        "decision": "팀 원본의 탐색·심사 UI와 서비스 경계를 검토했습니다. 후속 실행본은 SQLite 큐·신청 상태 저장을 연결했습니다.",
+        "result": "원본 Vue의 랜딩·심사 화면 확인. 후속 로컬 실행본은 접수·보완·승인 및 API·DB 검사 8개 기록.",
+        "scope": "원본 심사 UI는 API 연동 준비 상태입니다. 후속 FastAPI·SQLite 데모와 팀 MSA 구현 범위를 구분합니다.",
+        "url": "https://github.com/SKALA-group1/MSA-project-09.05.2026",
     },
     {
         "title": "HONBOT", "subtitle": "질문한 강의 시점과 답변 근거를 함께 기록",
@@ -305,40 +306,10 @@ def draw_flow(c: canvas.Canvas, steps: list[str], top: float) -> None:
             paragraph(c, ">", x + width + 2, top + 10, gap - 2, 9, MUTED)
 
 
-def draw_diagram(c: canvas.Canvas, kind: str, top: float, height: float) -> None:
-    """목적: 화면 이미지가 없는 프로젝트의 확인된 구현 흐름을 도식화합니다.
-
-    Args: c는 캔버스, kind는 rework 또는 rootkit, top·height는 배치 영역입니다.
-    Returns: 없음.
-    Raises: ValueError: 설명 문단이 지정 영역을 넘는 경우입니다.
-    Side Effects: PDF 페이지에 설명용 도식을 기록하며 실제 화면으로 표시하지 않습니다.
-    """
-    box(c, MARGIN, top, CONTENT, height, NAVY, 12)
-    paragraph(c, "IMPLEMENTATION FLOW", MARGIN + 24, top + 22, CONTENT - 48, 9, CORAL, True)
-    if kind == "rework":
-        rows = [("01  INPUT", "원천 CSV + 완성 PDF", "입력 자료와 결과물을 함께 읽기"),
-                ("02  ORCHESTRATION", "API · Queue · Worker", "outbox · 실행 임대 · 체크포인트"),
-                ("03  TOOLS + HUMAN", "업무 MCP · 검색 MCP · 담당자 확인", "계산 가능한 규칙과 사람의 판단 분리"),
-                ("04  OUTPUT", "계산 규칙 · 근거 · 업무 매뉴얼", "미해결 판단을 남기고 다음 기간 초안으로")]
-    else:
-        rows = [("SERVICE", "업무·이메일 온보딩", "학습 키트 · 연습 · 피드백 · 기록"),
-                ("MY PART", "한국어 연습 기능의 RAG 연동", "전체 서비스 안의 개인 담당 영역"),
-                ("RAG FLOW", "연습 맥락 → 자료 검색 → 근거 연결", "학습 경험과 참고 자료를 연결"),
-                ("LEARNING", "피드백 확인 · 다시 연습", "참고 근거를 읽고 표현을 수정하는 학습 흐름")]
-    for index, (label, title, detail) in enumerate(rows):
-        y = top + 61 + index * 63
-        paragraph(c, label, MARGIN + 24, y, 125, 7, CORAL, True)
-        paragraph(c, title, MARGIN + 157, y - 3, CONTENT - 181, 12, WHITE, True, max_height=32)
-        paragraph(c, detail, MARGIN + 157, y + 19, CONTENT - 181, 8, colors.HexColor("#BDCBDD"), max_height=25)
-        if index < 3:
-            c.setStrokeColor(colors.HexColor("#425166"))
-            c.line(MARGIN + 24, HEIGHT - y - 45, WIDTH - MARGIN - 24, HEIGHT - y - 45)
-
-
 def project_page(c: canvas.Canvas, project: dict[str, Any], index: int) -> None:
     """목적: 실제 화면·사용 흐름·역할·결과를 한 장의 프로젝트 사례로 편집합니다.
 
-    Args: c는 캔버스, project는 사례 데이터, index는 1부터 시작하는 사례 번호입니다.
+    Args: c는 캔버스, project는 image 필수·caption 선택인 사례 데이터, index는 1부터 시작하는 사례 번호입니다.
     Returns: 없음.
     Raises: OSError: 이미지 접근 실패. ValueError: 문단 배치 범위 초과.
     Side Effects: PDF에 프로젝트 한 페이지를 추가합니다.
@@ -348,13 +319,9 @@ def project_page(c: canvas.Canvas, project: dict[str, Any], index: int) -> None:
     paragraph(c, project["subtitle"], MARGIN, 110, CONTENT, 12, INK, max_height=20)
     paragraph(c, project["type"], MARGIN, 138, CONTENT, 8, BLUE, True)
     paragraph(c, project["stack"], MARGIN, 154, CONTENT, 7.5, MUTED)
-    if "image" in project:
-        box(c, MARGIN, 178, CONTENT, 333, WHITE, 9, True)
-        draw_image(c, project["image"], MARGIN, 178, CONTENT, 333, 7)
-        caption = "실제 실행 화면 · 로컬 포트폴리오 기록"
-    else:
-        draw_diagram(c, project["diagram"], 178, 333)
-        caption = "구현·역할 기록을 요약한 흐름도 · 실제 UI 캡처 아님"
+    box(c, MARGIN, 178, CONTENT, 333, WHITE, 9, True)
+    draw_image(c, project["image"], MARGIN, 178, CONTENT, 333, 7)
+    caption = project.get("caption", "실제 실행 화면 · 로컬 포트폴리오 기록")
     paragraph(c, caption, MARGIN, 516, CONTENT, 6.8, MUTED)
     draw_flow(c, project["flow"], 539)
     paragraph(c, project["problem"], MARGIN, 589, CONTENT, 9, INK, max_height=30)
@@ -541,7 +508,7 @@ def build_pdf(font_regular: Path, font_bold: Path) -> Path:
     for path in (font_regular, font_bold):
         if not path.is_file():
             raise FileNotFoundError(f"폰트 파일을 찾을 수 없습니다: {path}")
-    for name in ["portrait.jpg"] + [p["image"] for p in PROJECTS if "image" in p]:
+    for name in ["portrait.jpg"] + [p["image"] for p in PROJECTS]:
         if not (ASSETS / name).is_file():
             raise FileNotFoundError(f"입력 이미지가 없습니다: {name}")
     pdfmetrics.registerFont(TTFont("Nanum", str(font_regular)))

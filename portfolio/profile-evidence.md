@@ -35,3 +35,15 @@
 2026년 12월 11일 사용자 확인을 우선했습니다. 자유학기 성과발표회 수상명은 **최우수상**입니다. 최신 공개 구성은 [경험기술서](./experience.md)와 [포트폴리오](./index.html)를 기준으로 합니다.
 
 2024.08 웹툰 텍스트 추출·TTS 프로젝트 경험과 이후 ToonVoice의 웹 UI·FastAPI·SQLite·macOS 엔진 확장은 별도 단계입니다. 개인 기여는 사용자 제공 이력과 작성자 확인이 가능한 기록을 기준으로 설명합니다.
+
+## 팀 프로젝트와 개인 담당 범위
+
+2026년 12월 11일 GitHub의 팀 저장소와 로컬 프로젝트 자료를 다시 대조했습니다. 공개된 서비스 화면은 팀의 구현을 보여 주며, 화면에 보이는 모든 기능을 개인 기여로 해석하지 않습니다. 화면별 출처와 구현 범위는 [화면 자료 출처](./screen-sources.md)에 정리했습니다.
+
+| 프로젝트 | 정식 팀 저장소와 확인 근거 | 개인 담당 범위 |
+|---|---|---|
+| Re:Work | [skala-5-final/rework](https://github.com/skala-5-final/rework). 팀 저장소의 실행 화면·README와 로컬 팀 보고서에서 프로젝트 및 팀 참여를 확인했습니다. | **기획 및 MCP 설계**. 사용자 확인을 기준으로 하며, 팀 화면 전체의 프런트엔드·백엔드 구현을 개인 기여로 표현하지 않습니다. |
+| Rootkit | [skala-5-final/rootkit](https://github.com/skala-5-final/rootkit). [본인 커밋](https://github.com/skala-5-final/rootkit/commit/0fd1b82dcc0865e10e46fe8ed0c7c095e9308ac1)에서 문서 기반 문제집·한국어 피드백·RAG 연동 관련 변경을 확인했습니다. | **서비스 안의 한국어 연습 기능에 RAG 연동**. 전체 서비스는 업무·이메일 온보딩이며, 전체를 한국어 연습 서비스로 부르지 않습니다. |
+| GOLABA | [SKALA-group1/MSA-project-09.05.2026](https://github.com/SKALA-group1/MSA-project-09.05.2026). 로컬 팀 Vue 소스의 원본 화면 2개는 [기존 실행 기록](../MSA/portfolio-evidence/README.md)과 대조했습니다. | 기존에 정리한 백엔드 경계·이벤트·데이터 계약 검토 경험을 유지합니다. 팀 원본 UI와 이후 별도 실행본의 기능을 구분합니다. |
+
+Rootkit의 [KR-Nom/rootkit](https://github.com/KR-Nom/rootkit)은 초기 공개본이며, 최신 팀 결과를 대표하는 링크는 위 팀 저장소입니다. Re:Work의 별도 Order Balance MCP PoC 역시 정식 팀 구현과 구분합니다. 커밋 수나 GitHub 기여자 목록만으로 기획·설계 등 전체 참여 범위를 추정하지 않습니다.

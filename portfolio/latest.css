@@ -140,6 +140,16 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
 .toggle-icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 24px; height: 24px; font-size: 23px; font-weight: 400; line-height: 1; transition: transform .16s ease; }
 .case-details[open] > .case-toggle .toggle-icon { transform: rotate(45deg); }
 .case-details > .project-layout { padding-block: 28px 12px; }
+.screen-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 22px; }
+.screen-gallery-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.screen-gallery > a { min-width: 0; border: 1px solid var(--line); background: var(--white); }
+.screen-gallery > a:hover { border-color: var(--blue); text-decoration: none; }
+.screen-gallery img { width: 100%; aspect-ratio: 1.63; object-fit: contain; background: var(--paper-deep); }
+.screen-gallery > a > span { display: flex; justify-content: space-between; gap: 8px; padding: 11px 14px; font-size: 12px; font-weight: 700; }
+.screen-gallery > a > span > span { color: var(--blue); }
+.screen-source { margin-top: 14px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.screen-source a { text-decoration: underline; }
+.screen-frame > a { display: block; }
 .project-layout { display: grid; grid-template-columns: minmax(0,1.58fr) minmax(0,1fr); gap: 36px; align-items: start; }
 .project-visual, .project-story { min-width: 0; }
 .screen-frame { overflow: hidden; border: 1px solid var(--ink); background: white; }
@@ -166,24 +176,6 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
 .tech-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; list-style: none; }
 .tech-list li { padding: 4px 8px; border: 1px solid var(--line); color: var(--muted); font-size: 10px; line-height: 1.6; }
 .project-footnote { margin-top: 14px; color: var(--muted); font-size: 11px; line-height: 1.8; }
-.workflow-figure { min-height: 480px; padding: 30px; border: 1px solid var(--ink); background: var(--soft-blue); }
-.diagram-heading { display: flex; justify-content: space-between; gap: 15px; margin-bottom: 30px; color: #42528c; font-size: 10px; font-weight: 700; letter-spacing: .05em; }
-.workflow-figure h4 { font-size: 29px; line-height: 1.4; font-weight: 800; letter-spacing: -.05em; }
-.workflow-steps { display: grid; list-style: none; margin-top: 25px; }
-.workflow-steps li { display: flex; align-items: flex-start; gap: 20px; padding: 18px 0; border-top: 1px solid #bbc5e3; }
-.workflow-steps li > span { color: var(--blue); font-size: 23px; font-weight: 850; line-height: 1.4; }
-.workflow-steps strong { font-size: 16px; font-weight: 750; }
-.workflow-steps p { margin-top: 5px; color: #4c5a7b; font-size: 13px; line-height: 1.8; }
-.workflow-figure figcaption { margin-top: 23px; padding-top: 14px; border-top: 1px solid #bbc5e3; color: #4c5a7b; font-size: 11px; line-height: 1.7; }
-.rootkit-flow { background: #edf3e5; }
-.rootkit-flow .diagram-heading { color: #466346; margin-bottom: 24px; }
-.learning-route { display: grid; margin-top: 22px; }
-.learning-route > div { padding: 13px 0; }
-.learning-route div > span { display: block; margin-bottom: 5px; color: #486444; font-size: 10px; font-weight: 750; letter-spacing: .07em; }
-.learning-route strong { display: block; font-size: 16px; }
-.learning-route p { margin-top: 5px; color: #526350; font-size: 13px; line-height: 1.8; }
-.route-arrow { color: #78916e; font-size: 24px; line-height: 1; }
-.rootkit-flow figcaption { color: #526350; border-color: #becbb6; }
 .mobile-detail { display: flex; align-items: center; gap: 26px; margin-top: 17px; padding: 24px; border: 1px solid var(--line); background: var(--paper-deep); }
 .mobile-detail img { width: 106px; max-height: 230px; border: 1px solid var(--ink); object-fit: contain; }
 .mobile-detail strong { display: block; margin-top: 10px; font-size: 22px; font-weight: 750; line-height: 1.5; letter-spacing: -.04em; }
@@ -274,9 +266,6 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .project-summary { font-size: 22px; }
   .project-heading h3 { font-size: 27px; }
   .project-heading h3 span { display: block; }
-  .workflow-figure { padding: 25px; }
-  .workflow-figure h4 { font-size: 25px; }
-  .diagram-heading { flex-wrap: wrap; gap: 5px; }
   .experience-grid { gap: 34px; }
   .education-panel { padding: 23px; }
   .awards-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
@@ -315,16 +304,6 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .project-story dl { grid-column: 1; grid-row: 2 / span 4; }
   .project-result, .tech-list, .project-footnote { grid-column: 2; }
   .project-result { margin-top: 0; }
-  .workflow-figure { min-height: auto; padding: 29px; }
-  .workflow-steps { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
-  .workflow-steps li { display: block; }
-  .workflow-steps strong { display: block; margin-top: 12px; font-size: 15px; }
-  .workflow-steps p { font-size: 12px; }
-  .learning-route { display: flex; align-items: center; gap: 18px; }
-  .learning-route > div { flex: 1; min-width: 0; }
-  .learning-route strong { font-size: 15px; }
-  .learning-route p { font-size: 12px; }
-  .route-arrow { transform: rotate(-90deg); }
   .catalog-callout { align-items: flex-start; flex-direction: column; gap: 22px; }
   .experience-grid { grid-template-columns: 1fr; gap: 32px; }
   .education-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px; }
@@ -406,6 +385,8 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .project-link { width: calc(100% - 36px); min-height: 35px; margin-left: 36px; padding-left: 0; font-size: 12px; }
   .case-toggle { min-height: 48px; padding-inline: 12px; font-size: 12px; }
   .case-details > .project-layout { padding-block: 22px 9px; }
+  .screen-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .screen-gallery > a > span { padding: 9px; font-size: 11px; }
   .project-layout { gap: 24px; }
   .screen-bar { height: 25px; padding-inline: 8px; font-size: 6px; }
   .screen-bar i { width: 5px; height: 5px; }
@@ -422,18 +403,6 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .project-result { margin-top: 22px; }
   .project-result p { font-size: 14px; }
   .project-footnote { font-size: 12px; }
-  .workflow-figure { padding: 23px 20px; }
-  .diagram-heading { margin-bottom: 24px; font-size: 9px; }
-  .workflow-figure h4 { font-size: 26px; }
-  .workflow-steps { grid-template-columns: 1fr; gap: 0; margin-top: 24px; }
-  .workflow-steps li { display: flex; gap: 16px; padding-block: 16px; }
-  .workflow-steps strong { margin-top: 0; font-size: 15px; }
-  .workflow-steps p { font-size: 13px; }
-  .workflow-figure figcaption { font-size: 11px; }
-  .learning-route { display: grid; gap: 0; }
-  .learning-route strong { font-size: 15px; }
-  .learning-route p { font-size: 13px; }
-  .route-arrow { transform: none; }
   .mobile-detail { gap: 18px; padding: 20px; }
   .mobile-detail img { width: 80px; max-height: 174px; }
   .mobile-detail .small-index { font-size: 9px; }
@@ -544,10 +513,11 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .project-link { min-height: auto; font-size: 6pt; padding-left: 3mm; }
   .case-details > .project-layout, .project-layout { display: block; padding: 0; }
   .case-details::details-content { display: block; content-visibility: visible; }
+  .screen-gallery, .screen-source { display: none; }
   .project-visual { margin-bottom: 6mm; }
   .screen-frame { max-height: 118mm; box-shadow: none; }
   .screen-bar { height: 5mm; font-size: 4pt; }
-  .screen-frame > img { width: 100%; max-height: 105mm; object-fit: contain; }
+  .screen-frame > img, .screen-frame > a > img { width: 100%; max-height: 105mm; object-fit: contain; }
   .screen-frame figcaption { padding: 2mm 3mm; font-size: 6pt; }
   .flow { display: flex; gap: 4mm; margin-top: 3mm; }
   .flow-label { font-size: 5pt; }
@@ -566,20 +536,6 @@ h1 { font-size: clamp(54px,6.1vw,88px); font-weight: 850; line-height: 1.13; let
   .tech-list { margin-top: 3mm; }
   .tech-list li { padding: 1mm 2mm; font-size: 5pt; }
   .project-footnote { margin-top: 2mm; font-size: 5.5pt; }
-  .workflow-figure { min-height: 0; padding: 7mm; }
-  .diagram-heading { margin-bottom: 6mm; font-size: 5pt; }
-  .workflow-figure h4 { font-size: 20pt; }
-  .workflow-steps { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5mm; margin-top: 7mm; }
-  .workflow-steps li { display: block; padding-top: 4mm; }
-  .workflow-steps li > span { font-size: 18pt; }
-  .workflow-steps strong { display: block; margin-top: 3mm; font-size: 9pt; }
-  .workflow-steps p { font-size: 7pt; }
-  .workflow-figure figcaption { margin-top: 5mm; padding-top: 3mm; font-size: 6pt; }
-  .learning-route { display: flex; gap: 5mm; }
-  .learning-route strong { font-size: 9pt; }
-  .learning-route p { font-size: 7pt; }
-  .learning-route div > span { font-size: 5pt; }
-  .route-arrow { transform: rotate(-90deg); }
   .experience-section { break-before: page; padding: 9mm 7mm; background: var(--ink); }
   .experience-section .section-heading { display: block; margin-bottom: 7mm; }
   .experience-section .section-heading > p { display: none; }

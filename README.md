@@ -29,13 +29,38 @@
 
 | Re:Work | Rootkit |
 |---|---|
-| **업무 규칙·판단 근거를 복원하는 Agent** | **회사 문서 기반 업무·이메일 온보딩** |
+| [![Re:Work 실제 대시보드](./portfolio/assets/latest/rework-dashboard.png)](https://github.com/skala-5-final/rework) | [![Rootkit 실제 학습 키트](./portfolio/assets/latest/rootkit-kits.png)](https://github.com/skala-5-final/rootkit) |
+| **업무 규칙·판단 근거를 복원하는 Agent** | **한국어·영어 업무 이메일 학습** |
 | CSV·완성 보고서 → 계산 규칙 확인 → 담당자 질문 → 인수인계 매뉴얼 | 학습 과제 → 참고 자료 → 답안 작성 → 피드백 → 수정·재제출 |
 | 담당: **기획 및 MCP 설계** | 담당: **한국어 연습 기능의 RAG 연동** |
 | LangGraph · MCP · PostgreSQL · RabbitMQ | Next.js · TypeScript · FastAPI · RAG |
-| [프로젝트 경험](./portfolio/experience.md) | [프로젝트 경험](./portfolio/experience.md) · [초기 공개본](https://github.com/KR-Nom/rootkit) |
+| [팀 저장소·실제 화면 7개](https://github.com/skala-5-final/rework) · [프로젝트 경험](./portfolio/experience.md) | [팀 저장소](https://github.com/skala-5-final/rootkit) · [본인 기여 커밋](https://github.com/skala-5-final/rootkit/commit/0fd1b82dcc0865e10e46fe8ed0c7c095e9308ac1) |
 
-Rootkit의 전체 서비스와 개인 담당 범위를 구분했습니다. 한국어 연습 기능의 RAG 연동이 본인 담당이며, 초기 공개본과 과거 검증 기록이 해당 기능 전체의 현재 완료 상태를 뜻하지는 않습니다.
+두 프로젝트의 화면은 팀 서비스의 사용자 흐름입니다. Re:Work의 개인 담당은 기획·MCP 설계, Rootkit의 개인 담당은 한국어 연습 기능의 RAG 연동입니다. [실제 화면·저장소 출처](./portfolio/screen-sources.md)에서 기준 버전과 확인 범위를 볼 수 있습니다.
+
+<details>
+<summary><b>Re:Work · 진행부터 결과물까지 화면 더 보기</b></summary>
+
+| 분석 진행 | 담당자 확인 질문 |
+|---|---|
+| [![분석 진행](./portfolio/assets/latest/rework-progress.png)](./portfolio/assets/latest/rework-progress.png) | [![담당자 확인 질문](./portfolio/assets/latest/rework-questions.png)](./portfolio/assets/latest/rework-questions.png) |
+| 결과물·재실행 | 근거·계산 규칙 |
+| [![결과물](./portfolio/assets/latest/rework-results.png)](./portfolio/assets/latest/rework-results.png) | [![인수인계 매뉴얼](./portfolio/assets/latest/rework-manual.png)](./portfolio/assets/latest/rework-manual.png) |
+| 로그인 | 실행 추적 |
+| [![로그인](./portfolio/assets/latest/rework-login.png)](./portfolio/assets/latest/rework-login.png) | [![실행 추적](./portfolio/assets/latest/rework-langsmith.png)](./portfolio/assets/latest/rework-langsmith.png) |
+
+</details>
+
+<details>
+<summary><b>Rootkit · 서비스 소개와 기본 연습 화면 더 보기</b></summary>
+
+| 서비스 소개 | 기본 연습 · 저장소 데모 문제 |
+|---|---|
+| [![서비스 소개](./portfolio/assets/latest/rootkit-landing.png)](./portfolio/assets/latest/rootkit-landing.png) | [![기본 연습](./portfolio/assets/latest/rootkit-practice.png)](./portfolio/assets/latest/rootkit-practice.png) |
+
+최신 팀 소스를 별도 실행한 화면입니다. 한국어 RAG 심화 연습은 승인된 활성 문제집이 없어 이번 캡처에 포함하지 않았습니다.
+
+</details>
 
 ## 화면으로 보는 서비스
 
@@ -47,30 +72,41 @@ Rootkit의 전체 서비스와 개인 담당 범위를 구분했습니다. 한�
 <td><a href="./LLM/rag/web/"><img src="./portfolio/assets/latest/doclens.png" alt="DocLens PDF 질의응답 화면"></a><br><b>DocLens</b> · 답변 옆에서 원문 페이지와 근거를 확인</td>
 <td><a href="./projects/toonvoice/"><img src="./portfolio/assets/latest/toonvoice.png" alt="ToonVoice 대사 편집과 음성 생성 화면"></a><br><b>ToonVoice</b> · OCR 대사를 편집하고 목소리와 속도를 선택</td>
 </tr><tr>
-<td><a href="./projects/golaba/"><img src="./portfolio/assets/latest/golaba.png" alt="GOLABA 지원사업 검토 화면"></a><br><b>GOLABA</b> · 접수·보완·승인 상태를 이어 주는 업무 화면</td>
+<td><a href="https://github.com/SKALA-group1/MSA-project-09.05.2026"><img src="./portfolio/assets/latest/golaba-main.png" alt="GOLABA 팀 프로젝트 원본 Vue 랜딩 화면"></a><br><b>GOLABA</b> · 원본 지원사업 탐색·신청 UI와 백엔드 설계 경험</td>
 <td><a href="./projects/honbot/"><img src="./portfolio/assets/latest/honbot.png" alt="HONBOT 강의 질문 화면"></a><br><b>HONBOT</b> · 질문한 강의 시점과 답변 근거를 연결</td>
 </tr></table>
 
 [전체 화면 중심 포트폴리오 HTML](./portfolio/index.html) · [PDF로 바로 보기](./portfolio/hyeonjin-portfolio.pdf)
+
+<details>
+<summary><b>GOLABA · 원본 심사 화면과 후속 실행본</b></summary>
+
+| 팀 원본 심사 UI | 후속 로컬 실행본 |
+|---|---|
+| [![원본 심사 UI](./portfolio/assets/latest/golaba-screening.png)](./portfolio/assets/latest/golaba-screening.png) | [![후속 실행본](./portfolio/assets/latest/golaba.png)](./portfolio/assets/latest/golaba.png) |
+
+원본 심사 UI는 API 연동 준비 상태입니다. 접수·보완·승인을 연결한 후속 FastAPI·SQLite 실행본과 구분합니다.
+
+</details>
 
 ## 대표 프로젝트 12
 
 | 프로젝트 | 사용자 흐름 | 핵심 기술 |
 |---|---|---|
 | [셀장고](https://github.com/shinharyeong/PL_Management_Skala) | 손익 조회 → 제출·소명 → 승인·취합 | Vue · Spring Boot · Python · PostgreSQL |
-| [Re:Work](./portfolio/experience.md) | 자료 등록 → 규칙·근거 확인 → 인수인계 | LangGraph · MCP · outbox · RabbitMQ |
-| [Rootkit](https://github.com/KR-Nom/rootkit) | 학습 과제 → 답안 작성 → 피드백·재제출 | Next.js · TypeScript · RAG |
+| [Re:Work](https://github.com/skala-5-final/rework) | 자료 등록 → 규칙·근거 확인 → 인수인계 | LangGraph · MCP · outbox · RabbitMQ |
+| [Rootkit](https://github.com/skala-5-final/rootkit) | 학습 과제 → 답안 작성 → 피드백·재제출 | Next.js · TypeScript · RAG |
 | [HowToDo](./WebService/) | 프로필 → 팀 참여 → 역할·목표 → 팀 보드 | Vue 3 · Node.js · SQLite |
 | [Order Balance](./LLM/order-balance/web/) | 발주 초안 → 수량 조정 → 확인·확정 → CSV | FastAPI · 제약 계산 · 로컬 Qwen |
 | [DocLens](./LLM/rag/web/) | PDF → 질문 → 답변·페이지 근거 → 이력 | E5 · FAISS · Qwen · SQLite |
 | [ToonVoice](./projects/toonvoice/) | 이미지 → OCR 편집 → 음성 → WAV | FastAPI · macOS Vision·TTS |
 | [SKALA Shop](./Spring/Online-shoppingmall/) | 상품 → 주문 → 취소 → 재고·포인트 재조회 | Spring Boot · JPA · H2 |
-| [GOLABA](./projects/golaba/) | 신청 → 사전 점검 → 보완 → 담당자 승인 | FastAPI · SQLite 작업 큐 |
+| [GOLABA](https://github.com/SKALA-group1/MSA-project-09.05.2026) | 지원사업 탐색 → 신청·접수 → 심사 UI | Vue · MSA 설계 · REST/Kafka 계약 |
 | [HONBOT](./projects/honbot/) | 강의 → 질문 → 시점 근거 → 복습 | FastAPI · SQLite · 로컬 Qwen |
 | [CourtCast](./WebService/Court/) | 시설 검색 → 예약 링크·날씨 → 즐겨찾기 | 공공데이터 · FastAPI · SQLite |
 | [RC 데이터 스튜디오](./projects/line-tracing-car/) | 이미지·조작값 → 데이터 검토 → 학습·추론 | FastAPI · TensorFlow · 세션 데이터 |
 
-각 실행 코드의 README에서 설치·실행 방법을 확인할 수 있습니다. Re:Work는 경험기술서로 소개하며, Rootkit 링크는 초기 공개본입니다.
+각 프로젝트의 팀 저장소와 실행 코드 README를 연결했습니다. GOLABA는 [원본 화면·설계](./MSA/)와 [후속 FastAPI·SQLite 실행본](./projects/golaba/)을 함께 볼 수 있습니다.
 
 ## 현장과 팀에서 배운 것
 
