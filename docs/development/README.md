@@ -1,5 +1,17 @@
 # 포트폴리오 개발 안내
 
+## 롯데호텔 DX 제출본
+
+`portfolio/lotte-dx.html`과 `portfolio/lotte-dx.css`는 롯데호텔 DX용 10쪽 문서입니다. 같은 HTML을 Chrome에서 인쇄해 `portfolio/hyeonjin-lotte-dx.pdf`로 저장합니다. 10개 `.page[data-page]`가 표지, 직무 연결, 셀장고, Re:Work, GOLABA, Order Balance, 인프라 학습, 경력·수상, 업무 적용 제안, 추가 GitHub URL을 구성합니다. 사진·화면은 기존 `assets/latest/`를 재사용합니다.
+
+브라운 `#816C5B`에 골드·아이보리를 조합했습니다. [롯데호텔 공식 브랜드 페이지](https://www.lottehotel.com/global/ko/brands/about/lotte-hotel)와 기존 브랜드 참고 기록의 웹 색상을 참고한 개인 지원 문서이며 공식 CI 매뉴얼이나 회사 발행 문서가 아닙니다.
+
+범용 30쪽 포트폴리오와 분리해 관리합니다. 추가 프로젝트 8개와 전체 경험 목록은 공개 GitHub URL로 연결하며, 개인 역할·팀 구현·교육 실습·호텔 업무 적용 제안을 구분합니다. 인프라 페이지의 3계층 도식은 공개 Compose 구성의 요약이며 실제 운영 대시보드를 재현한 이미지가 아닙니다.
+
+2026.12.11 Chrome 159에서 A4 10쪽으로 출력하고 전체 페이지를 렌더해 제목·화면·캡션·역할·표·URL·페이지 번호를 확인했습니다. HTML의 본문 163개 블록이 각 해당 PDF 쪽에 모두 포함됩니다. 이미지 8개, 외부·메일 링크 25개(고유 22개), 내부 앵커와 중복 ID를 검사했으며 파일 누락·개인 로컬 경로 노출은 없습니다. 프로젝트 실행 테스트는 재실행하지 않았습니다.
+
+## 전체 포트폴리오
+
 제출 원본은 `portfolio/index.html`입니다. `portfolio/latest.css`, `portfolio/latest.js`, `portfolio/assets/latest/`와 함께 웹 열람과 PDF 인쇄에 공통으로 사용합니다. 원래 서비스 소스와 분리된 정적 문서이며 외부 API나 서버 없이 이미지·본문을 표시합니다.
 
 대표 사례 12개와 이미지 갤러리, 경력·수상에 이어 3쪽 경험기술서(`#experience-record`)와 27개 경험 목록(`#experience-catalog`)을 같은 HTML 본문에 포함합니다. 제출 내용의 편집 지점은 HTML이며 별도 PDF용 사례 데이터나 생성 스크립트는 사용하지 않습니다.

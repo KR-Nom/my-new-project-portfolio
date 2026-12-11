@@ -7,7 +7,9 @@
 
 사용자가 다음 행동을 알 수 있는 화면을 만들고,<br>그 뒤의 API, 데이터, 검증 기준까지 연결합니다.
 
-[통합 포트폴리오 PDF](./portfolio/hyeonjin-portfolio.pdf) · [같은 내용의 HTML](./portfolio/index.html)
+[롯데호텔 DX 제출본 · 10쪽 PDF](./portfolio/hyeonjin-lotte-dx.pdf) · [제출본 HTML](./portfolio/lotte-dx.html)
+
+[전체 포트폴리오 · 30쪽 PDF](./portfolio/hyeonjin-portfolio.pdf) · [전체 HTML](./portfolio/index.html)
 
 [GitHub](https://github.com/KR-Nom) · [Email](mailto:jhn17577@gmail.com)
 
@@ -133,6 +135,8 @@
 [경험 목록](./portfolio/experience-catalog.md)에 Weather Flow, Local Design Studio, Re:Work PoC, RoomFit, 로봇 센서 RAG, Prompt ER, Text-to-SQL, Excel 병합, 예측 모델, PostgreSQL, MLOps, Kubernetes 등의 학습과 설계를 함께 정리했습니다. 대표 프로젝트와 겹치는 항목이 포함된 **27개 경험 묶음**이며 별도 제품 27개를 뜻하지 않습니다.
 
 ## 자료 안내
+
+- [롯데호텔 DX 제출본](./portfolio/hyeonjin-lotte-dx.pdf): 셀장고·Re:Work·GOLABA·Order Balance와 인프라 학습을 직무에 연결한 10쪽. 추가 프로젝트는 GitHub URL로 연결
 
 - [통합 PDF](./portfolio/hyeonjin-portfolio.pdf): 사진·대표 사례·모든 화면 갤러리·경력·수상·3쪽 경험기술서·27개 경험을 이어 담은 30쪽 제출용 문서
 - [HTML 원본](./portfolio/index.html): PDF와 같은 본문의 반응형 포트폴리오. 저장소를 내려받아 열면 이미지도 함께 표시됩니다.
