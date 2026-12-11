@@ -28,20 +28,29 @@
 
 이미지·폰트 누락은 파일 관련 예외, 문단 범위 초과는 `ValueError`로 중단됩니다. `main`의 인자 오류는 `SystemExit`입니다. 파일 생성은 `build_pdf`에서 명시적으로 실행하며 원본 자료·환경·캐시는 작성하지 않습니다.
 
-## 정적 화면 필터
+## 정적 화면 탐색
 
 소스: [latest.js](../../portfolio/latest.js)
 
-`initializePortfolio → 이벤트 등록 → handleFilterClick → applyProjectFilter`
-
-`hashchange → handleHashChange → revealLinkedProject → 필요한 경우 applyProjectFilter`
+- `initializePortfolio → handleFilterClick → applyProjectFilter`
+- `대표 카드 클릭 → handleProjectLinkClick → openProject`
+- `hashchange → handleHashChange → revealLinkedProject → openProject`
+- `scroll / resize → handleNavigationScroll → renderNavigation → updateActiveNavigation`
+- `beforeprint → preparePrint`, `afterprint → restoreAfterPrint`
 
 | 함수 | 입력과 반환 | 역할·부작용 |
 |---|---|---|
-| `initializePortfolio` | 없음 → 없음 | 필수 요소가 있으면 클릭·해시 이벤트 등록 후 도구 모음 표시. 없으면 종료 |
+| `initializePortfolio` | 없음 → 없음 | 필터·문서 클릭·해시·스크롤·인쇄 이벤트 등록. 필수 요소가 없으면 정적 상태 유지 |
 | `applyProjectFilter` | 분야·사례·버튼·상태 요소 → 없음 | 사례 `hidden`, 버튼 `aria-pressed`·선택 클래스, 표시 개수 변경 |
-| `revealLinkedProject` | 사례·버튼·상태 요소 → 없음 | 직접 연결한 사례가 숨겨져 있으면 전체 필터로 복원하고 스크롤 |
-| `handleFilterClick` | 클릭 이벤트 → 없음 | 필터 버튼 클릭만 처리. 도구 모음 밖 요소는 무시 |
-| `handleHashChange` | 없음 → 없음 | 해시 이동 시 사례 표시 확인 |
+| `openProject` | 사례 ID·사례·버튼·상태 → 사례 요소 또는 null | 숨겨진 대상의 필터 해제와 `details.open` 설정. 미등록 ID는 무시 |
+| `revealLinkedProject` | 사례·버튼·상태 요소 → 없음 | 해시 대상을 펼친 뒤 해당 위치로 이동 |
+| `updateActiveNavigation` | 메뉴 링크·구간 요소 → 없음 | CSS 앵커 여백과 실제 헤더 하단 중 큰 값에 32px를 더한 진입선으로 `aria-current=location` 갱신. 문서 하단에서는 마지막 구간 활성화 |
+| `handleFilterClick` | 클릭 이벤트 → 없음 | 필터 버튼의 선택만 처리 |
+| `handleProjectLinkClick` | 클릭 이벤트 → 없음 | 대표 카드 목적지를 기본 앵커 이동 전에 펼침. 같은 해시 재클릭도 지원 |
+| `handleHashChange` | 없음 → 없음 | 직접 주소·뒤로가기에 맞춰 사례와 메뉴 갱신 |
+| `renderNavigation` | 없음 → 없음 | 프레임 예약 상태를 초기화하고 메뉴 갱신 |
+| `handleNavigationScroll` | 없음 → 없음 | 스크롤·크기 변경을 프레임당 한 번으로 묶음 |
+| `preparePrint` | 없음 → 없음 | 메모리에 각 사례의 표시·접힘 상태 저장 후 전체 표시. 중복 호출은 무시 |
+| `restoreAfterPrint` | 없음 → 없음 | 인쇄 완료·취소 후 이전 표시·접힘 상태 복원, 임시 상태 해제 |
 
-이 함수들은 파일·네트워크·저장소를 변경하지 않습니다. JavaScript를 사용할 수 없으면 도구 모음은 숨겨지고 전체 사례가 그대로 표시됩니다. 입력은 페이지가 정의한 버튼과 사례 요소를 사용합니다.
+이 함수들은 파일·네트워크·저장소를 변경하지 않습니다. 필터 입력은 페이지에 정의한 버튼 값을 사용합니다. 상세 펼침은 네이티브 `details/summary`여서 JavaScript 없이도 키보드로 사용할 수 있습니다. JavaScript가 없으면 분야 도구 모음은 숨겨지고 사례 12개를 모두 탐색할 수 있습니다.

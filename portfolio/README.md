@@ -30,3 +30,9 @@ python3 -B portfolio/build_latest.py --font-regular /path/to/NanumGothic-Regular
 기존 `build.mjs`, `content.mjs`, `additions/`와 Figma 문서는 이전 디자인 작업 자료이며 최신 HTML의 생성 경로가 아닙니다. `VERIFICATION-13.md`는 이전 9개 서비스의 실행 기록입니다.
 
 개발 구조와 함수 호출 관계는 [개발 안내](../docs/development/README.md)에 정리했습니다.
+
+## 화면의 읽기 순서
+
+소개 → 대표 작업 3개 미리보기 → 관심 분야별 상세 → 경력·수상 → 자료 다운로드·연락 순서입니다. 셀장고·HowToDo·DocLens는 처음부터 펼쳐 보여 주고 다른 사례는 제목 아래에서 열 수 있습니다. 대표 카드로 이동하면 필터와 접힘 상태도 함께 해제합니다.
+
+단순한 정보 배치를 바탕으로 큰 타이포, 선명한 윤곽선, 반투명 헤더, 표지의 은은한 오로라 색을 사용합니다. 동작 줄이기 설정을 따르며, 브라우저 인쇄 시 전체 사례를 펼치고 인쇄 후 사용자가 보던 상태를 복원합니다.
