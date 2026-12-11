@@ -53,10 +53,9 @@ educationItem(education,3,'2024.03–2024.05','패스트캠퍼스','나도 할 �
 educationItem(education,4,'2023.06–2023.07','호남 ICT이노베이션스퀘어','AI융합 개발과정 전남대 특별반','전처리·회귀·앙상블·군집화·PCA · CNN·RNN');
 
 const awards=aboutColumn('AWARDS',1296,560,orange,27);
-awardItem(awards,1,'2025.01','전남대학교 자유학기 성과발표회 대상','전남대학교 총장상','온도 감지 충전 · Arduino·NFC·UART');
-awardItem(awards,2,'2024.12','일취월장 프로그램 우수상','전남대학교 글로벌교육원장상','여수캠퍼스 2024학년도 2학기 학습법 우수 활동');
-awardItem(awards,3,'2024.09','대학생 무한도전 프로젝트 장려상','전남인재평생교육진흥원','LinkLike SNS형 플랫폼 · 팀장·기획·개발');
-awardItem(awards,4,'2024.08','수도권 ICT이노베이션스퀘어\nDeep Dive 프로젝트 우수상','수도권 ICT이노베이션스퀘어','시각장애인 AI 웹툰 안내 · 텍스트 추출·TTS');
-awardItem(awards,5,'2023.07','전남권 사회문제해결\n아이디어 공모전 대상','호남 ICT이노베이션스퀘어','폐교·유휴공간 스마트팜 · Python·회귀·PyQt5');
+awardItem(awards,1,'2025.01','전남대학교 자유학기 성과발표회 최우수상','전남대학교','온도 감지 충전 · Arduino·NFC·UART');
+awardItem(awards,2,'2024.09','대학생 무한도전 프로젝트 장려상','전남인재평생교육진흥원','LinkLike SNS형 플랫폼 · 팀장·기획·개발');
+awardItem(awards,3,'2024.08','수도권 ICT이노베이션스퀘어\nDeep Dive 프로젝트 우수상','수도권 ICT이노베이션스퀘어','시각장애인 AI 웹툰 안내 · 텍스트 추출·TTS');
+awardItem(awards,4,'2023.07','전남권 사회문제해결\n아이디어 공모전 대상','호남 ICT이노베이션스퀘어','폐교·유휴공간 스마트팜 · Python·회귀·PyQt5');
 
 return {createdNodeIds:created,mutatedNodeIds:mutated,slides:built.map(n=>({id:n.id,name:n.name})),screens,issues:check()};

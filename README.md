@@ -1,77 +1,106 @@
-# 장현진 포트폴리오
+<table><tr><td width="70%">
+<sub>JANG HYEONJIN · SELECTED WORKS · 2026.12</sub>
 
-사용자의 조작이 **API 요청·데이터 저장·재조회**로 이어지는 9개 프로젝트를 정리했습니다. AI 기능은 검색, 계산, 생성, 사용자의 확인 단계를 나누어 연결하고, 실행 근거와 구현 제약을 함께 기록했습니다.
+# 화면에서 시작해,<br>업무의 흐름까지.
 
-[Figma 참고자료](https://www.figma.com/slides/BtEeOASUuWzEkWpycXmhEb) · [13장 포트폴리오 HTML](./portfolio/index.html) · [실행 검증 기록](./portfolio/VERIFICATION-13.md) · [GitHub 프로필](https://github.com/KR-Nom)
+**장현진 | 서비스 개발 · AI · 데이터**
 
-## 대표 서비스
+사용자가 다음 행동을 알 수 있는 화면을 만들고,<br>그 뒤의 API, 데이터, 검증 기준까지 연결합니다.
 
-| 프로젝트 | 해결하려는 문제와 서비스 흐름 | 구현 구성 |
-|---|---|---|
-| [Order Balance](./LLM/order-balance/web/) | 재고·판매·예산을 함께 보고 발주 초안 생성 → 수량 조정 → AI 설명 확인 → 확정·CSV 출력 | 웹 UI · FastAPI · SQLite · 제약 기반 계산 · 로컬 Qwen |
-| [DocLens](./LLM/rag/web/) | PDF를 추가하고 질문 → 관련 페이지 검색 → 답변과 출처 확인 → 질의 이력 조회 | 웹 UI · FastAPI · E5 임베딩 · FAISS · Qwen · SQLite |
-| [ToonVoice](./projects/toonvoice/) | 웹툰 이미지 → 한국어 OCR → 대사·인물·목소리·속도 편집 → WAV 생성·내보내기 | 웹 UI · FastAPI · SQLite · macOS Vision/음성 엔진 |
-| [HowToDo](./WebService/) | 공통 협업 프로필과 팀별 역할·목표를 분리하고, 초대·팀 보드·공개범위를 관리 | Vue 3 · Node.js · SQLite · 쿠키 세션 · 팀 권한 |
-| [CourtCast](./WebService/Court/) | 공공 테니스장 검색 → 공식 예약상품 확인 → 날씨·현장 제보 비교 → 즐겨찾기 저장 | 웹 UI · FastAPI · SQLite · 서울 공공데이터 · Open-Meteo |
-| [SKALA Shop](./Spring/Online-shoppingmall/) | 상품 선택 → 포인트 주문 → 취소, 재고·주문 내역·판매순위를 함께 반영 | HTML/JavaScript · Spring Boot · JPA · H2 파일 DB |
-| [GOLABA](./projects/golaba/) | 지원사업 신청 → 규칙 기반 서류 점검 → 보완 제출 → 담당자 승인 | HTML/JavaScript · FastAPI · SQLite 작업 큐 |
-| [HONBOT](./projects/honbot/) | 강의 시청 중 질문 → 해당 시점 근거로 AI 답변 → 북마크·복습·학습 피드백 | HTML/JavaScript · FastAPI · SQLite · 로컬 Qwen |
-| [RC 주행 데이터 스튜디오](./projects/line-tracing-car/) | 카메라 이미지·조향·스로틀 값 조회와 업로드 → 세션별 CNN 학습·추론 | HTML/JavaScript · FastAPI · SQLite · TensorFlow |
+[PDF 포트폴리오](./portfolio/hyeonjin-portfolio.pdf) · [경험기술서](./portfolio/experience.md) · [전체 경험](./portfolio/experience-catalog.md)
 
-각 링크의 README에 실행 명령, 데이터 출처, 저장 위치와 현재 제한을 적었습니다. 서버와 DB가 필요한 서비스이므로 GitHub에서 HTML 파일만 열면 전체 기능이 실행되는 방식은 아닙니다. ToonVoice의 OCR·음성 생성은 macOS에서 실행합니다.
+[GitHub](https://github.com/KR-Nom) · [Email](mailto:jhn17577@gmail.com)
 
-## 추가 프로젝트의 구현 범위
+</td><td width="30%" align="center"><img src="./portfolio/assets/latest/portrait.jpg" width="210" alt="장현진 프로필 사진"></td></tr></table>
 
-이번에 [GOLABA](./projects/golaba/)·[HONBOT](./projects/honbot/)·[RC 주행 데이터 스튜디오](./projects/line-tracing-car/)를 별도 실행본으로 추가했습니다. 과거 프로젝트 경험과 이번 구현은 각 README에서 구분합니다. [GOLABA 원본 MSA 자료](./MSA/)의 Kafka·서비스별 DB 설계는 새 로컬 실행본의 SQLite 작업 큐와 구분합니다. RC 원본 차량의 펌웨어·실물 주행 성능은 이번 데이터 도구에서 검증하지 않았습니다.
+**12개 대표 사례**에 사용자 흐름과 구현 판단을, **27개 경험 묶음**에 제품·PoC·교육 실습의 넓이를 담았습니다. 원래 프로젝트와 이후 AI 코딩 도구를 활용한 확장은 구분해 기록했습니다.
 
-제출용 [13장 HTML](./portfolio/index.html)에는 경험·교육·수상, 9개 프로젝트, 마지막 연락처와 전체 GitHub 주소를 담았습니다. 프로젝트 하단 URL은 위 실행 코드의 폴더로 연결됩니다. Figma는 초기 설계 참고자료이며 HTML의 최신 13장 구성과 동기화되지 않을 수 있습니다.
+## 가장 최근에 연결한 업무
 
-## 기존 경험과 이번 구현
+### 셀장고 · 손익 제출부터 검토와 의사결정까지
 
-| 프로젝트 | 기존 작업·학습 자료 | 이번 포트폴리오에서 추가·검증한 부분 |
-|---|---|---|
-| Order Balance | 발주 에이전트 역할·프롬프트 설계, CrewAI 노트북과 합성 CSV 실행 기록 | 계산을 분리한 웹 검토 흐름, 수량 검증, 로컬 AI 설명, 확정 상태, SQLite 이력, CSV 출력 |
-| DocLens | pypdf 추출·청크 분할·임베딩·FAISS 기반 문서 QA 실습 | PDF 업로드, 로컬 임베딩·생성모델 연결, 문서·벡터·질의 이력 저장, 페이지별 근거 표시 |
-| ToonVoice | 사용자 제공 이력: 2024.08 Deep Dive 프로젝트 우수상, 시각장애인을 위한 웹툰 텍스트 추출·TTS 연계 서비스 개발 | 기존 경험을 바탕으로 새 ToonVoice 웹 UI·FastAPI·SQLite·macOS OCR/음성·WAV·파형 구현·검증 |
-| HowToDo | Vue 화면, MSW API 계약, OpenAPI·논리 DBML | 실제 Node API·SQLite·비밀번호 해시·세션·팀별 권한·공개범위 처리 |
-| CourtCast | 기존 화면 자료와 서비스 구상 | 서울 공식 시설 데이터·날씨 호출·캐시·제보·즐겨찾기를 연결한 신규 서비스 |
-| SKALA Shop | Spring REST·JPA와 주문·취소·재고·포인트 처리 | 파일 H2 지속성, 비밀번호 해시, 주문 화면 동기화와 실제 실행 검증 |
-| GOLABA | 지원사업 플랫폼의 백엔드 경계·이벤트·데이터 계약 검토 | 합성 공고·신청·규칙 점검·보완·담당자 승인 UI/API/SQLite 작업 큐 |
-| HONBOT | 영상 챗봇의 ChatGPT API 연동 학습 | 자체 제작 강의 영상·시점별 Q&A·로컬 모델 호출·질문/복습 DB |
-| RC 주행 데이터 | 3D 프린팅 차체·조이스틱 주행·CNN 학습 경험 | 공개 이미지·조작값 검토와 ZIP 수집, 세션 분리 CNN 학습·추론 도구 |
+전사 손익 → 조직별 제출 상태 → 계획 대비 Gap·소명 → 승인·취합 → 보고서·P&L.
 
-이번 서비스 확장은 **AI 코딩 도구의 도움을 받아 구현·검증**했습니다. 새로 추가한 서버·DB·엔진 연결을 과거 프로젝트의 완료 실적으로 소급하지 않습니다. 기존 노트북의 결과 수치와 현재 웹서비스의 실행 기록도 구분합니다.
+파서·ERD·업무 API·프런트엔드·의사결정 Agent를 잇는 공통 영역 개발과 통합에 기여했습니다. 화면의 숫자를 기간·버전·단위·출처와 함께 연결했습니다.
 
-## 확인한 실행 범위
+[![셀장고 손익 관리 화면](./portfolio/assets/latest/pl.png)](https://github.com/shinharyeong/PL_Management_Skala)
 
-| 서비스 | 현재 확인한 검증 |
+[팀 저장소](https://github.com/shinharyeong/PL_Management_Skala) · [기여·검증 범위](./portfolio/experience.md)
+
+| Re:Work | Rootkit |
 |---|---|
-| HowToDo | 실제 HTTP·SQLite 테스트 **12개**. 브라우저 프로필 저장·DB 일치와 서버 프로세스 재시작 지속성 |
-| SKALA Shop | Gradle 테스트 **18개** + 실제 HTTP·파일 DB·프로세스 재시작 확인 **7개**. 브라우저 주문·취소 |
-| CourtCast | API 테스트 **7개**. 검색·제보·즐겨찾기·날씨 캐시와 브라우저 저장·재시작 |
-| ToonVoice | 실제 macOS OCR·음성 엔진을 실행하는 통합 테스트 **2개**. 브라우저 편집·WAV 생성·재조회 |
-| Order Balance | 계산·수량·예산·확정 상태·CSV 테스트 **7개**. 브라우저 수정·저장·재조회와 로컬 AI 설명의 금액·수량 대조 |
-| DocLens | 입력·청크 검증 **4개** + 실제 NIST PDF 48페이지 검색·답변·원문 대조·DB 저장·재시작·다운로드 확인 |
-| GOLABA | API·DB 통합 테스트 **8개**. 접수→보완→승인, 작업 큐 복구·권한과 모바일 확인 |
-| HONBOT | API·DB 통합 테스트 **11개**. 로컬 Qwen의 실제 답변, 근거·복습 저장과 오류 후 재시도 확인 |
-| RC 주행 데이터 | 데이터·API 테스트 **10개**. 합성 시험 입력으로 1 epoch TensorFlow 학습·모델 저장·추론 확인 |
+| **업무 규칙·판단 근거를 복원하는 Agent** | **회사 문서 기반 업무·이메일 온보딩** |
+| CSV·완성 보고서 → 계산 규칙 확인 → 담당자 질문 → 인수인계 매뉴얼 | 학습 과제 → 참고 자료 → 답안 작성 → 피드백 → 수정·재제출 |
+| 담당: **기획 및 MCP 설계** | 담당: **한국어 연습 기능의 RAG 연동** |
+| LangGraph · MCP · PostgreSQL · RabbitMQ | Next.js · TypeScript · FastAPI · RAG |
+| [프로젝트 경험](./portfolio/experience.md) | [프로젝트 경험](./portfolio/experience.md) · [초기 공개본](https://github.com/KR-Nom/rootkit) |
 
-서로 다른 종류의 검증을 단일 성능 점수로 합산하지 않았습니다. 테스트 명령과 공개된 코드 근거는 [최신 검증 안내](./portfolio/VERIFICATION-13.md)와 각 프로젝트 README에 연결했습니다. 실제 AI 화면은 [Local AI Runtime](./projects/local-ai-runtime/README.md)의 Qwen3 1.7B 4-bit와 multilingual-e5-small을 사용했습니다. 확인한 답변·설명은 각각 단일 사례이며 정확도 벤치마크가 아닙니다.
+Rootkit의 전체 서비스와 개인 담당 범위를 구분했습니다. 한국어 연습 기능의 RAG 연동이 본인 담당이며, 초기 공개본과 과거 검증 기록이 해당 기능 전체의 현재 완료 상태를 뜻하지는 않습니다.
 
-## 이전 실습과 참고 자료
+## 화면으로 보는 서비스
 
-대표 서비스를 만들며 참고한 학습·설계 자료를 함께 보존합니다. 아래 자료 모두가 현재 대표 서비스에 완성된 기능으로 포함된다는 뜻은 아닙니다.
+<table>
+<tr>
+<td width="50%"><a href="./WebService/"><img src="./portfolio/assets/latest/howtodo.png" alt="HowToDo 협업 팀 보드"></a><br><b>HowToDo</b> · 프로필과 팀별 역할·목표를 분리하는 협업 보드</td>
+<td width="50%"><a href="./LLM/order-balance/web/"><img src="./portfolio/assets/latest/order-balance.png" alt="Order Balance 발주 검토 화면"></a><br><b>Order Balance</b> · 수량 수정과 계산 확인을 거쳐 확정하는 발주</td>
+</tr><tr>
+<td><a href="./LLM/rag/web/"><img src="./portfolio/assets/latest/doclens.png" alt="DocLens PDF 질의응답 화면"></a><br><b>DocLens</b> · 답변 옆에서 원문 페이지와 근거를 확인</td>
+<td><a href="./projects/toonvoice/"><img src="./portfolio/assets/latest/toonvoice.png" alt="ToonVoice 대사 편집과 음성 생성 화면"></a><br><b>ToonVoice</b> · OCR 대사를 편집하고 목소리와 속도를 선택</td>
+</tr><tr>
+<td><a href="./projects/golaba/"><img src="./portfolio/assets/latest/golaba.png" alt="GOLABA 지원사업 검토 화면"></a><br><b>GOLABA</b> · 접수·보완·승인 상태를 이어 주는 업무 화면</td>
+<td><a href="./projects/honbot/"><img src="./portfolio/assets/latest/honbot.png" alt="HONBOT 강의 질문 화면"></a><br><b>HONBOT</b> · 질문한 강의 시점과 답변 근거를 연결</td>
+</tr></table>
 
-| 분야 | 자료 |
-|---|---|
-| AI 파이프라인 | [Order Balance 노트북·CSV](./LLM/order-balance/) · [RAG 실습](./LLM/rag/) · [Developer Prompt ER / LangChain](./Langchain/) |
-| 모델 학습 | [Text-to-SQL · LoRA](./sLLM/) · [CNN 학습 비교](https://github.com/KR-Nom/skala-python-deep-learning) |
-| 클라이언트·API 연결 | [QuizFlash](./Answer/) · [Weather Flow](./Vue/skala-vue/src/components/practices/HandsOn/) · [HONBOT·자율주행 경험 설명](./projects/ai-experience/) |
-| 데이터·운영 | [GOLABA 설계](./MSA/) · [3-tier 게시판](./workspace/Day2/) · [매출 EDA](https://github.com/KR-Nom/skala-python-day2) · [PostgreSQL 튜닝](./DB/종합실습3/) · [AIOps 화면 설계](./projects/aiops/) |
-| 이전 프론트엔드 | [HowToDo의 Vue·MSW 단계 기록](./WebService/README.frontend-history.md) · [CourtCast 원래 화면 갤러리](./WebService/Court/index.html) |
+[전체 화면 중심 포트폴리오 HTML](./portfolio/index.html) · [PDF로 바로 보기](./portfolio/hyeonjin-portfolio.pdf)
 
-## 포트폴리오 열기
+## 대표 프로젝트 12
 
-[13장 HTML](./portfolio/index.html)을 내려받아 브라우저에서 확인할 수 있습니다. HTML 편집·PDF 저장 방법은 [사용 안내](./portfolio/README.md)를 참고하세요.
+| 프로젝트 | 사용자 흐름 | 핵심 기술 |
+|---|---|---|
+| [셀장고](https://github.com/shinharyeong/PL_Management_Skala) | 손익 조회 → 제출·소명 → 승인·취합 | Vue · Spring Boot · Python · PostgreSQL |
+| [Re:Work](./portfolio/experience.md) | 자료 등록 → 규칙·근거 확인 → 인수인계 | LangGraph · MCP · outbox · RabbitMQ |
+| [Rootkit](https://github.com/KR-Nom/rootkit) | 학습 과제 → 답안 작성 → 피드백·재제출 | Next.js · TypeScript · RAG |
+| [HowToDo](./WebService/) | 프로필 → 팀 참여 → 역할·목표 → 팀 보드 | Vue 3 · Node.js · SQLite |
+| [Order Balance](./LLM/order-balance/web/) | 발주 초안 → 수량 조정 → 확인·확정 → CSV | FastAPI · 제약 계산 · 로컬 Qwen |
+| [DocLens](./LLM/rag/web/) | PDF → 질문 → 답변·페이지 근거 → 이력 | E5 · FAISS · Qwen · SQLite |
+| [ToonVoice](./projects/toonvoice/) | 이미지 → OCR 편집 → 음성 → WAV | FastAPI · macOS Vision·TTS |
+| [SKALA Shop](./Spring/Online-shoppingmall/) | 상품 → 주문 → 취소 → 재고·포인트 재조회 | Spring Boot · JPA · H2 |
+| [GOLABA](./projects/golaba/) | 신청 → 사전 점검 → 보완 → 담당자 승인 | FastAPI · SQLite 작업 큐 |
+| [HONBOT](./projects/honbot/) | 강의 → 질문 → 시점 근거 → 복습 | FastAPI · SQLite · 로컬 Qwen |
+| [CourtCast](./WebService/Court/) | 시설 검색 → 예약 링크·날씨 → 즐겨찾기 | 공공데이터 · FastAPI · SQLite |
+| [RC 데이터 스튜디오](./projects/line-tracing-car/) | 이미지·조작값 → 데이터 검토 → 학습·추론 | FastAPI · TensorFlow · 세션 데이터 |
 
-API 키·비밀 설정·실행 DB·세션·가상환경·의존성 다운로드 파일은 공개 소스에서 제외합니다. 각 서비스는 로컬 실행과 포트폴리오 검증 범위이며, 공개 운영에 필요한 인증·운영 설정은 프로젝트별 README에서 구분했습니다.
+각 실행 코드의 README에서 설치·실행 방법을 확인할 수 있습니다. Re:Work는 경험기술서로 소개하며, Rootkit 링크는 초기 공개본입니다.
+
+## 현장과 팀에서 배운 것
+
+| 기간 | 경험 | 연결된 역량 |
+|---|---|---|
+| 2026.02–05 | **대신기공 · 폴란드 Płock 플랜트 QC 인턴** | Hydro Test 문서, PICS·WIR·MTC·ISO 대조, 자재·용접 추적성, Google Sheets 집계·조회 자동화 |
+| 2022.03–2025.06 | **전남대학교 R.O.B LAB · 학부연구생** | 시계열·RNN/LSTM 연구, 6개월 실험실장으로 세미나·발표 양식·협업 운영 |
+| 2024 | **LinkLike · 팀장** | 기업·지역 인재 연결 플랫폼의 방향 설정·역할 분담·진행 관리 |
+| 2023.10–11 | **ICT 우수교육생 뉴욕 국외연수** | 글로벌 ICT 기업·스타트업 실무 세션 및 기술 교육 |
+
+전남대학교 전기및반도체공학 학사(2018.03–2026.02). SKALA 4기 생성형 AI 서비스 개발 과정(2026.07–현재)에서 웹·데이터·AI·인프라를 함께 학습하고 있습니다.
+
+## 수상과 문제 해결
+
+| 시점 | 수상 | 관련 경험 |
+|---|---|---|
+| 2025.01 | **자유학기 성과발표회 최우수상** · 전남대학교 | 온도 감지 기반 충전 프로그램, Arduino·NFC·UART |
+| 2024.09 | **대학생 무한도전 프로젝트 장려상** | LinkLike 기획·개발 및 팀 리드 |
+| 2024.08 | **Deep Dive 프로젝트 우수상** | 시각장애인을 위한 웹툰 텍스트 추출·TTS |
+| 2023.07 | **전남권 사회문제해결 아이디어 공모전 대상** | 폐교·유휴공간 스마트팜 분석·프로토타입·발표 |
+
+## 전체 경험 27
+
+[경험 목록](./portfolio/experience-catalog.md)에 Weather Flow, Local Design Studio, Re:Work PoC, RoomFit, 로봇 센서 RAG, Prompt ER, Text-to-SQL, Excel 병합, 예측 모델, PostgreSQL, MLOps, Kubernetes 등의 학습과 설계를 함께 정리했습니다. 대표 프로젝트와 겹치는 항목이 포함된 **27개 경험 묶음**이며 별도 제품 27개를 뜻하지 않습니다.
+
+## 자료 안내
+
+- [PDF](./portfolio/hyeonjin-portfolio.pdf): 사진·프로젝트 화면·경력·수상·대표 사례를 담은 제출용 문서
+- [경험기술서](./portfolio/experience.md): 문제, 역할, 선택, 구현과 확인 범위를 담은 상세 서술
+- [HTML](./portfolio/index.html): 반응형 화면 중심 소개. 저장소를 내려받아 열면 이미지도 함께 표시됩니다.
+- [이전 실행 검증 기록](./portfolio/VERIFICATION-13.md): 기존 9개 서비스의 실행 근거. 이번 문서 갱신에서 프로젝트 테스트를 재실행한 것은 아닙니다.
+
+스크린샷은 기존 실행 기록의 화면이며 데모·합성 자료를 포함합니다. 이후 AI 도구 보조 확장을 과거 팀 프로젝트 성과로 소급하지 않습니다. 코드·데이터 출처와 현재 제한은 각 프로젝트 README에 남겼습니다.

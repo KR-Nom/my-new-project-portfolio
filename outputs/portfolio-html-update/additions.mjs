@@ -70,8 +70,7 @@ export function renderAbout(asset) {
 <article class="ab-entry"><p class="ab-date">2023.06–2023.07</p><h4 class="ab-title">호남 ICT이노베이션스퀘어</h4><p class="ab-role">AI융합 개발과정 전남대 특별반</p><p class="ab-summary">전처리·회귀·앙상블·군집화·PCA · CNN·RNN</p></article>
 </div></section>
 <section class="ab-column ab-awards"><h3 class="ab-column-heading">AWARDS</h3><div class="ab-list">
-<article class="ab-entry"><h4 class="ab-title">전남대학교 자유학기 성과발표회 대상</h4><p class="ab-issuer">2025.01 · 전남대학교 총장상</p><p class="ab-summary">온도 감지 충전 · Arduino·NFC·UART</p></article>
-<article class="ab-entry"><h4 class="ab-title">일취월장 프로그램 우수상</h4><p class="ab-issuer">2024.12 · 전남대학교 글로벌교육원장상</p><p class="ab-summary">여수캠퍼스 2024학년도 2학기 학습법 우수 활동</p></article>
+<article class="ab-entry"><h4 class="ab-title">전남대학교 자유학기 성과발표회 최우수상</h4><p class="ab-issuer">2025.01 · 전남대학교</p><p class="ab-summary">온도 감지 충전 · Arduino·NFC·UART</p></article>
 <article class="ab-entry"><h4 class="ab-title">대학생 무한도전 프로젝트 장려상</h4><p class="ab-issuer">2024.09 · 전남인재평생교육진흥원</p><p class="ab-summary">LinkLike SNS형 플랫폼 · 팀장·기획·개발</p></article>
 <article class="ab-entry"><h4 class="ab-title">수도권 ICT이노베이션스퀘어<br>Deep Dive 프로젝트 우수상</h4><p class="ab-issuer">2024.08 · 수도권 ICT이노베이션스퀘어</p><p class="ab-summary">시각장애인 AI 웹툰 안내 · 텍스트 추출·TTS</p></article>
 <article class="ab-entry"><h4 class="ab-title">전남권 사회문제해결<br>아이디어 공모전 대상</h4><p class="ab-issuer">2023.07 · 호남 ICT이노베이션스퀘어</p><p class="ab-summary">폐교·유휴공간 스마트팜 · Python·회귀·PyQt5</p></article>

@@ -6,6 +6,8 @@ GIT_WORKFLOW.md
 
 # Private course and presentation materials
 *.pdf
+# 공개 제출용으로 제작한 최신 포트폴리오만 포함합니다.
+!/portfolio/hyeonjin-portfolio.pdf
 *.ppt
 *.pptx
 
